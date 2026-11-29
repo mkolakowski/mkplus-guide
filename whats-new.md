@@ -12,6 +12,24 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Animations share five timings, and Reduce Motion reaches all of them
+
+_Version 1.435.0 · 28 November 2026_
+
+- Every animation now uses one of five timings, so screens, cards and buttons move alike.
+- With Reduce Motion on, anything that would slide across the screen fades instead.
+
+<details markdown="1">
+<summary>Everything in 1.435.0</summary>
+
+**Changed**
+
+- Animations across the app use five shared timings: quick for a touch, a fade for things appearing, and one each for a change on a screen, a whole screen coming or going, and letting go of something you dragged.
+- Reduce Motion (Settings → Accessibility → Motion on your iPhone) now reaches every animation in the app: slides and springs become a short fade. Before, only the cover zoom, the backdrop and a few others followed it.
+- Some animations take a little longer or shorter than before, such as the reader sliding away as it closes. Nothing moves that didn't before.
+
+</details>
+
 ### A tidier series page
 
 _Version 1.432.0 · 27 November 2026_
