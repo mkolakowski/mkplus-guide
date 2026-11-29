@@ -107,7 +107,7 @@ With the Duo on its side and bent so the fold runs top to bottom, the two halves
 - A video: **Book Layout** (Video Playback → **Gestures & Buttons**) puts the picture in one half and the controls in the other. With **Large Controls** on, that half shows big skip and Play/Pause buttons and a wide timeline, which stay up while the rest of the controls hide (**Always Show Large Controls**).
 - A book: **Pages Either Side of the Fold** (Reading → **Page Layout**) leaves a gap as wide as the fold between two pages. An EPUB's two columns keep to either side of the fold when the Duo lies flat too.
 - Pictures: **Two Side by Side When Folded** (Image Viewer) shows two pictures at once, one each side of the fold, and moves on two at a time.
-- Browsing: **Split When Folded** puts a folder in one half and your saved servers in the other when you fold the Duo from flat. **From Home Too** does it from Home as well.
+- Browsing: **Split When Folded** puts a folder in one half and your saved servers in the other when you fold the Duo from flat. **From Home Too** does it from Home as well. The second half slides in from the edge as you fold, and **Close Half** slides it back out.
 
 ### Partly folded, like a laptop
 
