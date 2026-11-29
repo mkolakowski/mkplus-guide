@@ -12,6 +12,29 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Videos slide up as they open, and leave all in one piece
+
+_Version 1.436.0 · 28 November 2026_
+
+- A video's player slides up from the bottom over the page as it opens, instead of cutting in.
+- Closing a video sends the picture and all its buttons away together, and the page brightens as they go.
+- The first picture fades in instead of popping onto the black.
+
+<details markdown="1">
+<summary>Everything in 1.436.0</summary>
+
+**New**
+
+- Player Slides Up, in Settings → Video Playback → Gestures & Buttons: a video's player rises from the bottom over the page as it opens. Turn it off to have it there at once, as before. With Reduce Motion on, it fades in.
+
+**Changed**
+
+- Closing a video with its Close button sends it down past the bottom of the screen, gathering speed, with its buttons, Up Next and notices going with it. A swipe down carries on at your finger's speed.
+- The page behind a video darkens as the player comes up and brightens as it goes, including while you pull it down.
+- On a card, the tab bar steps aside and an inset card on the open iPhone Duo fills the screen as the player comes up, instead of a moment later.
+
+</details>
+
 ### Animations share five timings, and Reduce Motion reaches all of them
 
 _Version 1.435.0 · 28 November 2026_
