@@ -12,6 +12,29 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### The tab bar stays put, and Homes slide
+
+_Version 1.438.0 · 29 November 2026_
+
+- The tab bar stays where it is while a card slides up or a page grows from a cover; only its buttons change.
+- Going to another Home slides it in from the side its name is on.
+- Tabs fade into each other, and the highlight slides to the tab you pick.
+
+<details markdown="1">
+<summary>Everything in 1.438.0</summary>
+
+**New**
+
+- Slide Between Homes, in Settings → Home Screen: going to another Home, its widgets come in from the side its name is on and the old Home's leave the other way. Turn it off to have them cross-fade in place. With Reduce Motion on, they fade.
+
+**Changed**
+
+- The tab bar no longer travels with a card or a page growing from a cover: it stays where it is, and the page's buttons in it fade and resize in place. The tabs stand at the same height on every kind of page.
+- Back grows out of the top of the bar standing up, and melts back into it.
+- Tabs fade into each other instead of cutting, and the highlight behind the chosen tab slides to it. The highlight behind a Home's name slides too.
+
+</details>
+
 ### Covers grow into their pages everywhere, and what you touch answers
 
 _Version 1.437.0 · 28 November 2026_
