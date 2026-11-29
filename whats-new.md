@@ -12,6 +12,30 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Bending and turning the iPhone Duo, smoother
+
+_Version 1.439.0 · 29 November 2026_
+
+- Bend the open iPhone Duo while a video plays and the video slides into its half, with no black frames.
+- Playing a video from one half of Dual Screen grows that half to fill the screen.
+- Turning the phone lays the page out once, with the tab bar straight at its edge.
+
+<details markdown="1">
+<summary>Everything in 1.439.0</summary>
+
+**Changed**
+
+- Bending the open iPhone Duo like a book or a laptop while a video plays, the video shrinks and slides into its half, and grows back as you flatten it. It no longer goes black for a moment.
+- In Dual Screen, a half playing a video grows to fill the screen as the player comes, and shrinks back as it goes.
+- Turning the phone, the page is laid out once instead of rearranging itself again a moment later.
+
+**Fixed**
+
+- Turning the closed iPhone Duo upright again no longer draws the tab bar over the page's words for a moment.
+- Covers on Home no longer turn grey for a moment when it's laid out again after a turn, a bend or a split.
+
+</details>
+
 ### The tab bar stays put, and Homes slide
 
 _Version 1.438.0 · 29 November 2026_
