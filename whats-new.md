@@ -12,6 +12,26 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### The second half slides in as you bend
+
+_Version 1.440.0 · 29 November 2026_
+
+- Bend the open iPhone Duo on Home and the second half slides in from the edge, while Home keeps its covers.
+- Close Half slides it back out.
+
+<details markdown="1">
+<summary>Everything in 1.440.0</summary>
+
+**Changed**
+
+- With Split When Folded on, bending the open iPhone Duo on Home slides the second half in from the edge to the fold, and Close Half slides it back out. Home keeps its covers the whole way, and with Reduce Motion on the half fades instead.
+
+**Fixed**
+
+- Home no longer slides across as if you'd gone to another Home when its layout changes, as when you turn the phone or bend it into a split.
+
+</details>
+
 ### Bending and turning the iPhone Duo, smoother
 
 _Version 1.439.0 · 29 November 2026_
