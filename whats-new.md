@@ -12,6 +12,26 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Covers grow into their pages everywhere, and what you touch answers
+
+_Version 1.437.0 · 28 November 2026_
+
+- Tapping a cover in a library, in any layout, or under More Like This grows it into its page, as on Home.
+- Covers, tiles, rows and season buttons sink a little under your finger.
+- A show's page keeps Play's place while it loads, so the buttons under it don't jump.
+
+<details markdown="1">
+<summary>Everything in 1.437.0</summary>
+
+**Changed**
+
+- With Zoom into Covers on, a cover or thumbnail tapped in a library's list, grid, cards or carousel grows into the page it opens, and so does a More Like This cover. A folder's icon still opens its page as a card.
+- Covers, tiles, rows and season buttons all look pressed the same way under your finger. With Reduce Motion on they only dim.
+- A show's page holds Play's place and the line of facts under its title while they load, then fades them in, so Watched, Favorite and Home stay put.
+- Choosing a season slides the highlight to it, and its episodes fade in. A season you've already opened shows at once.
+
+</details>
+
 ### Videos slide up as they open, and leave all in one piece
 
 _Version 1.436.0 · 28 November 2026_
