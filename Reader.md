@@ -201,11 +201,11 @@ Your layout is saved in your Reading Profiles.
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/read-aloud-controls-editor.png" alt="The Read Aloud Controls editor on an iPhone 18 Pro Max: a page of text with one sentence highlighted, the timeline above it with a button at each end and the row of five buttons under the timeline, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
 </div>
 
-1. Tap any of the five slots in the row, or either end of the timeline. Choose **Play/Pause**, **Previous Sentence**, **Next Sentence**, **Back 10 Seconds**, **Forward 10 Seconds**, **Previous Chapter**, **Next Chapter**, **Sleep Timer**, **Speed** or **Stop Reading Aloud**. **None** leaves the slot empty, shown as a dashed circle.
+1. Tap any of the five slots in the row, or either end of the timeline. Choose **Play/Pause**, **Previous Sentence**, **Next Sentence**, **Back 10 Seconds**, **Forward 10 Seconds**, **Back 30 Seconds**, **Forward 30 Seconds**, **Previous Chapter**, **Next Chapter**, **Sleep Timer**, **Speed**, **Next Speed** or **Stop Reading Aloud**. **Speed** opens a list of speeds; **Next Speed** moves to the next one each time you tap it, and back to the slowest after the fastest. **None** leaves the slot empty, shown as a dashed circle.
 2. A button sits in one slot. Choose one that's already somewhere else and it moves.
 3. Tap **Reset** to go back to the usual row: a chapter back, a sentence back, Play/Pause, a sentence on and a chapter on, with the sleep timer and speed at the timeline's ends. Tap **Done**, or pull the page down, to close.
 
-Reading aloud, the reader follows what you chose. Empty slots close up. **Back 10 Seconds**, **Forward 10 Seconds** and the timeline are for books with their own narration, so they're left out when the iPhone's voice reads. If you leave **Play/Pause** out, the reader adds one in the middle, as there'd be no other way to pause. **Stop Reading Aloud** is the speaker at the top; put it in a slot as well if you want it in the row. A readaloud book has no speaker, and **Pause** stops it.
+Reading aloud, the reader follows what you chose. Empty slots close up. The 10- and 30-second skips and the timeline are for books with their own narration, so they're left out when the iPhone's voice reads. If you leave **Play/Pause** out, the reader adds one in the middle, as there'd be no other way to pause. **Stop Reading Aloud** is the speaker at the top; put it in a slot as well if you want it in the row. A readaloud book has no speaker, and **Pause** stops it.
 
 ## Where you left off
 

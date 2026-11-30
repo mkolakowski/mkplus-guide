@@ -12,6 +12,23 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### More Read Aloud buttons, and the screen stays on
+
+_Version 1.445.0 · 30 November 2026_
+
+- Read Aloud Controls can now hold Back 30 Seconds, Forward 30 Seconds and Next Speed, which moves to the next speed each time you tap it.
+- The screen no longer locks on its own while a book reads aloud.
+
+<details markdown="1">
+<summary>Everything in 1.445.0</summary>
+
+**New**
+
+- Read Aloud Controls (Settings → Reader Controls) has three more buttons to choose from: Back 30 Seconds and Forward 30 Seconds for books with their own narration, and Next Speed, which steps through the speeds and back to the slowest after the fastest.
+- Keep Screen On, in Settings → Reading → Read Aloud, stops the screen locking while a book reads aloud. It's on to start with; paused or stopped, the screen locks as usual.
+
+</details>
+
 ### Cards grow into place on the iPhone Duo
 
 _Version 1.444.0 · 30 November 2026_
