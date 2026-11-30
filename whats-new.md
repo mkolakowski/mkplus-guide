@@ -12,6 +12,25 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Cards leave with your finger
+
+_Version 1.441.0 · 29 November 2026_
+
+- Pull a card down and let go: it carries on at your finger's speed, its corners rounding as it comes away.
+- Search opens ready to type, with the keyboard, in one step.
+- The app opens on black, so a dark Home never flashes white.
+
+<details markdown="1">
+<summary>Everything in 1.441.0</summary>
+
+**Changed**
+
+- A card you pull down and let go of leaves at the speed your finger had, whether a slow pull or a flick, and goes back the same way if you let go early. Its corners round as you pull it away.
+- Search from the tab bar comes up with its field at the top and the keyboard, instead of moving the field up once it's open. The X beside the field closes it.
+- The app opens on a black screen whatever its theme or Light and Dark, so a dark Home no longer flashes white as it opens.
+
+</details>
+
 ### The second half slides in as you bend
 
 _Version 1.440.0 · 29 November 2026_

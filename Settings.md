@@ -53,7 +53,7 @@ Tap a row to open its page. A page is a list of sections, and most sections end 
 </div>
 
 1. On the **Settings** tab, tap **Search** in the tab bar.
-2. A sheet opens with a **Search Settings** field and the words **Find a setting by name.** Type a word or two.
+2. A sheet opens with a **Search Settings** field at the top, ready to type, and the words **Find a setting by name.** Type a word or two.
 3. Each result shows the setting's name and where it is, such as Video Playback › Subtitles. Tap one.
 4. Its page opens, scrolls to the setting and flashes it once.
 5. To close the search without choosing, tap the X beside the field.
