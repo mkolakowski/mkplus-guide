@@ -12,6 +12,32 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Tap Speed for the next speed
+
+_Version 1.446.0 · 30 November 2026_
+
+- Tap Speed in the Read Aloud controls to move to the next speed; hold it for the list of every speed.
+- Hold any Read Aloud button and choose Customize Buttons to change them.
+- The sleep timer and speed now sit beside the timeline as buttons of their own.
+
+<img src="images/iphone-18-pro-max/readaloud-narration.png" width="300" alt="A Storyteller book reading aloud its own narration on an iPhone 18 Pro Max: the spoken sentence highlighted, and at the bottom the chapter's timeline with the time played and left, the sleep timer and 1× as glass buttons on either side of it, above a row of Previous Chapter, Previous Sentence, Pause, Next Sentence and Next Chapter">
+
+<details markdown="1">
+<summary>Everything in 1.446.0</summary>
+
+**Changed**
+
+- Tap Speed for the Next Speed: a tap on Read Aloud's Speed button moves to the next speed, and holding it opens the list. Turn it off in Settings → Reading → Read Aloud to have a tap open the list, as before.
+- Next Speed is now part of Speed. If you'd placed it, Speed takes its spot.
+- The buttons at the timeline's ends are glass circles beside it, like the row's.
+
+**New**
+
+- Customize Buttons, when you hold any Read Aloud button, opens Read Aloud Controls over the book. A tip says so the first time the controls show.
+- Read Aloud Buttons in an EPUB's Aa menu opens it too.
+
+</details>
+
 ### More Read Aloud buttons, and the screen stays on
 
 _Version 1.445.0 · 30 November 2026_
