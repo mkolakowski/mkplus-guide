@@ -111,6 +111,7 @@ Settings → **File Browsing** is about folders: how they look, what the buttons
 - **A-Z Index** puts a rail of letters down the right edge of a list sorted by **Name**.
 - **Card Titles Over Artwork** writes each card's title on its picture, over a dark fade. Off, it sits in a panel under it.
 - **Sort Button Reverses**: a tap reverses the sort, and a hold opens the menu of ways to sort. Off, a tap opens the menu. **Layout Button Cycles** does the same for the layout button.
+- **Flick Through the Carousel**: a hard flick along a folder's Carousel glides past several covers before it stops on one. Off, each swipe moves one cover.
 - **Sort Button Shows the Order** has the sort button show what it sorts by and which way, with an arrow that flips as you tap.
 - **Hold Shows File Menu**: pressing and holding a file opens a menu with **Select**, **Copy**, **Cut**, **Move**, **Rename**, **Show Info** and **Delete**. Off, it starts select mode with that file marked.
 - **Sort Beside Layout Button** puts the sort button in the top bar next to the layout button.

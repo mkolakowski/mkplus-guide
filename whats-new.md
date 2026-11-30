@@ -12,6 +12,26 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Flick through the Carousel
+
+_Version 1.443.1 · 30 November 2026_
+
+- A hard flick along a folder's Carousel now glides past several covers, still stopping with one in the middle.
+- The side bar keeps its colors while a card opens.
+
+<details markdown="1">
+<summary>Everything in 1.443.1</summary>
+
+**New**
+
+- Flick Through the Carousel: a hard flick along the Carousel glides past several covers. Off, each swipe moves one cover.
+
+**Fixed**
+
+- The side bar no longer changes color as a card opens on the iPhone Duo; only its top buttons change.
+
+</details>
+
 ### Series in their own colors
 
 _Version 1.443.0 · 30 November 2026_
