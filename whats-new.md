@@ -12,6 +12,35 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Series in their own colors
+
+_Version 1.443.0 · 30 November 2026_
+
+- Tap a series and its page slides up over the library, in colors taken from its cover.
+- On the open iPhone Duo on its side, a series' details fill the left screen and its books the right.
+- A swipe along a folder's Carousel always stops with a cover in the middle.
+
+<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max, its page in a deep red taken from its red cover: the cover, name and details, a Continue Chapter 2 button across the page with Mark Read, New Ones and Home under it, the summary, and All Chapters">
+
+<details markdown="1">
+<summary>Everything in 1.443.0</summary>
+
+**New**
+
+- Series in the Poster's Colors: a series page's background is a soft wash of its cover's colors, light in Light mode and dark in Dark. Off, the cover is blurred behind it as before.
+- Series Slide Up as Cards: a series opens as a card sliding up over the library, which dims under it. Off, it grows out of its cover.
+
+**Changed**
+
+- On the folded iPhone Duo, a card runs right up to the tab bar down the side, with no gap.
+- On the open iPhone Duo on its side, a series' details fill the left screen and its volumes and chapters the right.
+
+**Fixed**
+
+- A folder's Carousel no longer stops between two covers after a swipe.
+
+</details>
+
 ### Smoother, at 120 Hz
 
 _Version 1.442.0 · 29 November 2026_
