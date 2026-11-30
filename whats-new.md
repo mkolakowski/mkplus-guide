@@ -12,6 +12,23 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Cards grow into place on the iPhone Duo
+
+_Version 1.444.0 · 30 November 2026_
+
+- On the iPhone Duo, a show or film grows out of its cover straight into its card, with nothing running past the card's edge.
+- Back shrinks it into its cover again.
+
+<details markdown="1">
+<summary>Everything in 1.444.0</summary>
+
+**Fixed**
+
+- On the iPhone Duo's front screen, opening a show or film no longer shows a wider panel past the card's right edge, under the side bar, for a moment.
+- The blur behind a card now comes in once the card is in place, rather than growing with it.
+
+</details>
+
 ### Flick through the Carousel
 
 _Version 1.443.1 · 30 November 2026_
