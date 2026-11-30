@@ -12,6 +12,25 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Smoother, at 120 Hz
+
+_Version 1.442.0 · 29 November 2026_
+
+- On an iPhone with a ProMotion display, the app's animations now run at up to 120 frames a second.
+- Films play more evenly, at a refresh rate that matches the video.
+- To save battery, iOS's Accessibility → Motion → Limit Frame Rate keeps every app at 60.
+
+<details markdown="1">
+<summary>Everything in 1.442.0</summary>
+
+**Changed**
+
+- Covers zooming, cards sliding, the player rising and Homes sliding now run at up to 120 frames a second on an iPhone with a ProMotion display, as scrolling already did.
+- A video asks the screen for a rate that suits it: a 24 frames a second film at 48, so each frame shows for the same time and the screen isn't held at 120 for the whole film.
+- To keep the screen at 60 for battery, turn on Limit Frame Rate in the Settings app → Accessibility → Motion. Low Power Mode does it too.
+
+</details>
+
 ### Cards leave with your finger
 
 _Version 1.441.0 · 29 November 2026_

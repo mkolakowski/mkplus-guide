@@ -73,6 +73,8 @@ Settings only lists the switches your device can use, and search only finds thos
 - The tab bar floats across the bottom. Turn your iPhone on its side and a video fills the screen, and a book shows two pages side by side. See [Watching video](Video-Player.html) and [Reading](Reader.html#two-pages-at-once).
 - A small iPhone, such as the iPhone 17e, gets the same app and the same settings. There's nothing that's only for small iPhones. If the bar feels big, turn off Settings → Home Screen → **Tab Names** for symbols only, in a smaller bar. **Fit Shelves to the Screen** in the same place keeps Home's covers from running past the edge. In an EPUB, **Text Size** and **Margins** are in Reading Options.
 
+- On an iPhone with a ProMotion display, the app's animations run at up to 120 frames a second, and a video asks for a rate that suits it, such as 48 for a film. To save battery, turn on **Limit Frame Rate** in the Settings app → Accessibility → Motion: it keeps every app at 60. Low Power Mode does too.
+
 ## The iPhone Duo
 
 The Duo folds, and the app notices how it's held: closed, open, and partly folded. Settings → Home Screen, File Browsing, Video Playback, Reading, Catalogs and Image Viewer each have a few switches that only show on a Duo. Some are advanced, so turn on **Show Advanced Settings** to see all of them.
