@@ -12,6 +12,21 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### See how far you've read your downloads
+
+_Version 1.448.0 · 30 November 2026_
+
+- Downloaded books show how far you've read them, with a bar along the cover.
+
+<details markdown="1">
+<summary>Everything in 1.448.0</summary>
+
+**New**
+
+- Downloads → Ready to Read shows how far you've read each book ("25% read", with a bar along its cover), or that it's finished.
+
+</details>
+
 ### Wider grids, and no library reading button
 
 _Version 1.447.0 · 30 November 2026_
