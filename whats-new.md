@@ -12,6 +12,21 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Unfolding keeps your place in the recording
+
+_Version 1.446.5 · 30 November 2026_
+
+- Unfold or fold your iPhone Duo while a book is read aloud and the page shows the sentence being read, still marked.
+
+<details markdown="1">
+<summary>Everything in 1.446.5</summary>
+
+**Fixed**
+
+- Unfolding or folding an iPhone Duo while a book is read aloud now keeps the sentence being read marked, and opens the page it's on.
+
+</details>
+
 ### Storyteller books keep their place
 
 _Version 1.446.3 · 30 November 2026_
