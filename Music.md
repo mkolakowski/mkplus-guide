@@ -65,7 +65,7 @@ The full screen has everything about the song and the controls for it:
 
 Tap **Queue** at the top right to see what's playing and what's next, in the order it will play. The song playing now has a speaker beside it. Tap any song to jump to it, and tap **Done** to go back.
 
-An audiobook from a Storyteller catalog plays in Now Playing too, with a book's buttons in place of some of these: skips of 15 and 30 seconds, its speed, a sleep timer and its chapters. See [Storyteller](OPDS-Catalogs.html#storyteller).
+An audiobook from a Storyteller catalog plays in Now Playing too, with a book's buttons in place of some of these: skips of 15 and 30 seconds, its speed, a sleep timer and its chapters. If you listened further on another device, resuming it goes there; see [Read, and keep your place](OPDS-Catalogs.html#read-and-keep-your-place). See [Storyteller](OPDS-Catalogs.html#storyteller).
 
 An audiobook in a Jellyfin library plays the same way: tap it, or any part of a book that's split into several files, and it picks up where you left off, in MK Plus or in another Jellyfin app. A book in several files plays as one, each file a chapter. The chapters of a single file (an M4B's) are listed by name.
 
