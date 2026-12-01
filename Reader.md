@@ -167,7 +167,7 @@ Some EPUBs carry their own recording, with each sentence marked as it's spoken. 
 - The sentence being spoken is highlighted (in teal, or the color you pick in Settings → Reading → Turning Pages → **Highlight Color**), and the page turns to follow it.
 - A sentence that would run past the bottom of a page starts on the next page instead, so the highlighted sentence isn't cut in two by a page turn. Pages sometimes end early because of it, but never with more than a third of the page left blank: where moving a sentence would leave more, it stays split. A split sentence, or one longer than a whole page, turns to its next page as the narration reaches it. To lay the pages out as other books are, turn off Settings → Reading → **Turning Pages** → **Keep Sentences on One Page**.
 - Above the row of buttons, as in the video player, a timeline shows the chapter: the time played and the time left. Drag it to move through the chapter. The sleep timer and the speed sit at its ends.
-- It keeps playing when you lock your iPhone or switch apps, and the Lock Screen shows the book with play, pause and skip.
+- It keeps playing when you lock your iPhone or switch apps, and the Lock Screen shows the book with play, pause and skip. Your place moves with it, and the page turns to where it got to when you come back.
 - The speed and the sleep timer (the moon) work as they do for the iPhone's voice.
 
 <div class="shot" markdown="0">
