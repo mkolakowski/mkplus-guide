@@ -209,7 +209,7 @@ Reading aloud, the reader follows what you chose. Empty slots close up. The 10- 
 
 ## Where you left off
 
-Every book opens at the page you were last on. In a readaloud book, **Play** carries on from the sentence it stopped at, as long as that sentence is on the page you're on; turn to another page and it starts at the top of that one. For books on a book server, your place also goes back to the server as you read. See [Book servers](OPDS-Catalogs.html).
+Every book opens at the page you were last on. In a readaloud book, **Play** carries on from the sentence it stopped at, as long as that sentence is on the page you're on; turn to another page and it starts at the top of that one. For books on a book server, your place also goes back to the server as you read, and a book you read further on another device offers that place when you come back to it. See [Read, and keep your place](OPDS-Catalogs.html#read-and-keep-your-place).
 
 ## What went wrong
 
