@@ -12,6 +12,22 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Audiobooks pick up where your other device left off
+
+_Version 1.451.0 · 1 December 2026_
+
+- Resume a paused Storyteller audiobook, or come back to the app, and it moves to where you listened to on your iPad or another device.
+
+<details markdown="1">
+<summary>Everything in 1.451.0</summary>
+
+**New**
+
+- A paused Storyteller audiobook checks Storyteller when you resume it or come back to the app, and goes to the place you reached on another device.
+- Audiobooks Played Elsewhere (Settings → Catalogs): Go There moves on its own; Ask First asks on Now Playing.
+
+</details>
+
 ### Pick up where your other device left off
 
 _Version 1.450.0 · 1 December 2026_
