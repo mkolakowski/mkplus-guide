@@ -10,6 +10,27 @@ nav_order: 1
 
 The highlights of each MK Plus update since public TestFlight testing began (version 1.281.0), newest first. Every detail is in **Settings → Changelog** in the app.
 
+## December 2026
+
+### Select off the side bar
+
+_Version 1.449.0 · 1 December 2026_
+
+- On the iPhone Duo, Select is no longer down the side bar. Press and hold a file to select, or turn Select Button back on.
+
+<details markdown="1">
+<summary>Everything in 1.449.0</summary>
+
+**Changed**
+
+- Select Button (Settings → Home Screen) puts a folder's Select back in the iPhone Duo's side bar. It's off to start with.
+
+**Fixed**
+
+- Grid, Cards and Carousel no longer stop a little short of the list's width in folders on the closed iPhone Duo.
+
+</details>
+
 ## November 2026
 
 ### See how far you've read your downloads
