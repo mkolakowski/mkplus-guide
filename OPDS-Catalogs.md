@@ -138,7 +138,7 @@ To have a tap open the book straight away, turn off Settings → **Catalogs** �
 
 Tap a book to open it. With Settings → **Catalogs** → **Stream Comic Pages** on, a Kavita or Komga comic opens straight away and its pages load as you read. With it off, the whole comic downloads first, which reads more smoothly on a slow connection.
 
-With **Sync Reading Progress** on (also in Settings → **Catalogs**), your page goes back to Kavita, Komga or Storyteller as you read and reaching the last page marks the book read. A book you haven't opened on this iPhone starts where the server says you left off, even if you last read it on another device. The books you're partway through also appear in the **Continue Reading** widget on Home.
+With **Sync Reading Progress** on (also in Settings → **Catalogs**), your page goes back to Kavita, Komga or Storyteller as you read and reaching the last page marks the book read. A book you haven't opened on this iPhone starts where the server says you left off, even if you last read it on another device. A book you have opened here starts at the server's place when you've read or listened further on another device since, such as your iPad, or in Storyteller's own app. With **Pick Up From Other Devices** on, a book you left open checks again when you come back to it or tap **Play**: if you've read further somewhere else, a card asks whether to go there (**Go There**) or keep your page (**Stay**). The books you're partway through also appear in the **Continue Reading** widget on Home.
 
 ### How a catalog's books read
 

@@ -12,6 +12,28 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Pick up where your other device left off
+
+_Version 1.450.0 · 1 December 2026_
+
+- Come back to a Storyteller book you left open, or tap Play: if you read or listened further on your iPad or another device, you can go there.
+- Storyteller audiobooks and CarPlay start at the place from your other device too.
+
+<details markdown="1">
+<summary>Everything in 1.450.0</summary>
+
+**New**
+
+- A book you left open checks Storyteller again when you come back to it or tap Play. If you got further on another device, a card offers Go There or Stay.
+- Pick Up From Other Devices (Settings → Catalogs) turns that check off. Opening a book still starts at the newest place.
+
+**Fixed**
+
+- Storyteller audiobooks and CarPlay now start where you listened to last on another device, not only the first time.
+- A downloaded audiobook's place saved offline now reaches Storyteller once you're back online.
+
+</details>
+
 ### Select off the side bar
 
 _Version 1.449.0 · 1 December 2026_
