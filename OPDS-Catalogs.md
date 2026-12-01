@@ -61,7 +61,7 @@ Storyteller lines up an ebook with its audiobook and makes a **readaloud** book:
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/audiobook-player.png" alt="An audiobook-only book playing on an iPhone 18 Pro Max: the cover, the title, author and Chapter 2 · The Second Tone under it, the bar across the chapter, skip back 15 and skip on 30 either side of Pause, and the speed (1.0×), Stop and the sleep timer below, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
 </div>
 
-- With **Sync Reading Progress** on, your place goes back to Storyteller, so its own apps open where you left off, and the other way round.
+- With **Sync Reading Progress** on, your place goes back to Storyteller, so its own apps open where you left off, and the other way round: a book you read on in Storyteller's app opens there in MK Plus, downloaded or not. While a recording plays with the iPhone locked, your place moves with it.
 
 #### Sign in on Storyteller's own page
 

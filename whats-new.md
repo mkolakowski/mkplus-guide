@@ -12,6 +12,24 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Storyteller books keep their place
+
+_Version 1.446.3 · 30 November 2026_
+
+- Listening to a Storyteller book with the iPhone locked now keeps your place, and sends it to Storyteller.
+- A book you read on in Storyteller's own app opens there, downloaded or not.
+
+<details markdown="1">
+<summary>Everything in 1.446.3</summary>
+
+**Fixed**
+
+- Listening to a Storyteller book's recording with the iPhone locked now moves your place with it, on the iPhone and in Storyteller, so the book opens where you stopped listening.
+- A Storyteller book you read on in Storyteller's app or on another device opens at that place, downloaded or not, even if you've opened it on this iPhone before.
+- Coming back to a book with its recording paused turns the page to where it stopped.
+
+</details>
+
 ### Tap Speed for the next speed
 
 _Version 1.446.0 · 30 November 2026_
