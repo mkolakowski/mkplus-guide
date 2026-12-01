@@ -142,12 +142,11 @@ With **Sync Reading Progress** on (also in Settings → **Catalogs**), your page
 
 ### How a catalog's books read
 
-A book server, or one library in it, can have its own [reading profile](Reading-Profiles.html) and single settings of its own, so manga can read one way and novels another:
+A book server can have its own [reading profile](Reading-Profiles.html) and single settings of its own, so one server's books can read differently from another's:
 
-- **The whole server:** on its page (Settings → **Server List**, then the server), tap **Reading**. **Sync Reading Progress** there can be **On** or **Off** for this server only.
-- **One library:** open the library and tap the book button at the top.
+- On its page (Settings → **Server List**, then the server), tap **Reading**. **Sync Reading Progress** there can be **On** or **Off** for this server only.
 
-Each setting starts as **Same as Settings** (or **Same as Catalog** for a library). A library's choice wins over its server's, and a book's own changes win over both. A book you open from Home follows the library you last opened it from.
+Each setting starts as **Same as Settings**. A book's own changes win over its server's.
 
 ## Download for offline
 

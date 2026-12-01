@@ -12,6 +12,26 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## November 2026
 
+### Wider grids, and no library reading button
+
+_Version 1.447.0 · 30 November 2026_
+
+- On the iPhone Duo's front screen, Grid, Cards and Carousel now use the same width as the list.
+- Reading in This Library is gone: a library's books read the way their book server says.
+
+<details markdown="1">
+<summary>Everything in 1.447.0</summary>
+
+**Changed**
+
+- Reading in This Library has been removed. A catalog library's books now follow the book server's Reading, then Settings → Reading. Choices you made for one library no longer apply.
+
+**Fixed**
+
+- On the closed iPhone Duo, a folder or library in Grid, Cards, Carousel or Posters no longer stops well short of the side bar: it's as wide as the list.
+
+</details>
+
 ### Unfolding keeps your place in the recording
 
 _Version 1.446.5 · 30 November 2026_

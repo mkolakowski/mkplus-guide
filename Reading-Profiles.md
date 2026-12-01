@@ -6,7 +6,7 @@ nav_order: 7
 
 # Reading profiles
 
-A reading profile is a named set of reading settings, such as Manga or Novels. Make one in Settings → **Reading**, then give it to a book server, one of its libraries or a single book, and every book there reads that way.
+A reading profile is a named set of reading settings, such as Manga or Novels. Make one in Settings → **Reading**, then give it to a book server or a single book, and every book there reads that way.
 
 ## What a profile holds
 
@@ -29,27 +29,22 @@ Swiping, the Custom Zones grid, Reader Controls, the volume buttons and Auto Tur
 2. Give it a name and tap **Save**. It starts from your settings as they are now.
 3. Tap the profile to open its own page. **Book Types**, **Page Layout** and **Turning Pages** there change only that profile.
 
-**Used By** lists the book servers, libraries and books that read with it. The **…** button has **Make Default**, which copies the profile into Settings → Reading, plus **Rename**, **Duplicate** and **Delete**.
+**Used By** lists the book servers and books that read with it. The **…** button has **Make Default**, which copies the profile into Settings → Reading, plus **Rename**, **Duplicate** and **Delete**.
 
 ## Where a profile can go
 
 Settings → **Reading** itself is the default: how a book reads when nothing else says otherwise. On top of it:
 
 - **A book server:** on its page (Settings → **Server List**, then the server), tap **Reading**.
-- **One library:** open the library and tap the book button at the top.
 - **One book:** in the book, open **Reading Options** (or **Aa** for an EPUB).
 
 Each starts as **Same as** the level under it, then you can pick a profile. Books from folders, file shares and **Downloads** have only the default and the book itself.
 
-<div class="shot" markdown="0">
-<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/library-reading.png" alt="A library's Reading editor on an iPhone 18 Pro Max: Profile, then each setting, with Reading Direction set to Right to Left and the rest Same as Catalog, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
-</div>
-
 ## Tweaks: one setting on its own
 
-A book server, a library or a book can also change single settings without a whole profile. These are its tweaks. In the **Reading** editor, each setting says **Same as** and where its value comes from, such as **Same as Manga (Right to Left)**; choose a value to make it a tweak.
+A book server or a book can also change single settings without a whole profile. These are its tweaks. In the **Reading** editor, each setting says **Same as** and where its value comes from, such as **Same as Manga (Right to Left)**; choose a value to make it a tweak.
 
-- **Save as Profile…** turns how that server or library reads now into a new profile and picks it.
+- **Save as Profile…** turns how that server reads now into a new profile and picks it.
 - **Clear Tweaks** puts every setting back to **Same as**.
 
 A book server's **Reading** editor also has **Sync Reading Progress**: **Same as Settings**, **On** or **Off**, for that server only.
@@ -59,11 +54,10 @@ A book server's **Reading** editor also has **Sync Reading Progress**: **Same as
 For each setting, the first of these that sets it wins:
 
 1. The book's tweak, then the book's profile.
-2. The library's tweak, then the library's profile.
-3. The book server's tweak, then its profile.
-4. Settings → **Reading**.
+2. The book server's tweak, then its profile.
+3. Settings → **Reading**.
 
-A profile answers every setting, so a profile on a library hides the book server's tweaks. Storyteller's readaloud books start with taps that only show the controls, and **Slide**, until one of these levels says otherwise.
+A profile answers every setting, so a profile on a book hides the book server's tweaks. Storyteller's readaloud books start with taps that only show the controls, and **Slide**, until one of these levels says otherwise.
 
 ## Changing a book while you read
 
