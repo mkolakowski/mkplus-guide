@@ -12,6 +12,25 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### When a book or manga was published
+
+_Version 1.452.0 · 2 December 2026_
+
+- A book's page says when it was published, where its server or file knows.
+- Series pages on Komga and in folders of comics say the year the series started.
+
+<img src="images/iphone-18-pro-max/book-page.png" width="300" alt="The Gift of the Magi's page on an iPhone 18 Pro Max: its cover beside the title, author, format and Published 2005, with a wide Read button and the Mark as Read button">
+
+<details markdown="1">
+<summary>Everything in 1.452.0</summary>
+
+**New**
+
+- A book's page says when it was published: the day, the month or just the year, whichever is known. It comes from the catalog (Kavita, Komga, Storyteller, calibre, Calibre-Web and others), or from a comic (CBZ) or EPUB on a share. With no date, there's no line.
+- A series page outside Kavita says "Since" and the year of its first book, as Kavita's already did. Settings → Catalogs → Start Year turns it off.
+
+</details>
+
 ### Audiobooks pick up where your other device left off
 
 _Version 1.451.0 · 1 December 2026_

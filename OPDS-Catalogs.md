@@ -106,7 +106,7 @@ A library's series show as covers, three across or more. The library's name is a
 
 Tap a series and its page slides up as a card over the library, in colors taken from its cover: light ones in Light mode, dark ones in Dark. Close it to slide it back down. To have it grow out of its cover instead, turn off Settings → **Catalogs** → **Series Slide Up as Cards**. To have the cover itself, blurred, behind the page, turn off **Series in the Poster's Colors**.
 
-A series page shows its cover and name, a line with how many volumes and chapters there are and how much you've read, when it was last updated, and its summary. Across the page is a button for what to read next. It says **Start Reading**, **Continue**, **Read Next** or **Read Again**, whichever fits where you are. Under it, **Mark Read** marks the whole series read (or unread), **New Ones** downloads new chapters as they arrive, and **Home** adds the series to a Home. When a series has both volumes and chapters, a row of covers above the list shows one kind at a time, and **Volumes** and **Chapters** switch between them. A swipe along the row stops on a cover, and the cover to read next has a round read button that opens it. If you'd rather the row scrolled freely, turn off Settings → **Catalogs** → **Series Shelf Snaps to Covers**.
+A series page shows its cover and name, a line with how many volumes and chapters there are and how much you've read, when it was last updated, the year it started, and its summary. Across the page is a button for what to read next. It says **Start Reading**, **Continue**, **Read Next** or **Read Again**, whichever fits where you are. Under it, **Mark Read** marks the whole series read (or unread), **New Ones** downloads new chapters as they arrive, and **Home** adds the series to a Home. When a series has both volumes and chapters, a row of covers above the list shows one kind at a time, and **Volumes** and **Chapters** switch between them. A swipe along the row stops on a cover, and the cover to read next has a round read button that opens it. If you'd rather the row scrolled freely, turn off Settings → **Catalogs** → **Series Shelf Snaps to Covers**.
 
 On an iPhone Duo open on its side, the series' details fill the left screen and its books the right. On an iPhone Duo or iPad, a series page opens on a card with the series' colors, and the strip beside it keeps your Home's colors. To have the series' colors fill the strip and the band above the card too, turn on Settings → **Catalogs** → **Series Color Around the Card**.
 
@@ -124,10 +124,12 @@ If you'd rather not have series pages, turn off Settings → **Catalogs** → **
 
 ### A book's page
 
-Tapping a book opens its page, the way a movie opens its own: the cover, title and author, the series it's in and where, its pages and size, how far you've read and its summary. **Read** opens the book (**Continue** once you've started, **Read Again** once you've finished), and closing the book brings you back to its page. The **Mark as Read** button beside it, a book with a tick, marks the book read or unread.
+Tapping a book opens its page, the way a movie opens its own: the cover, title and author, the series it's in and where, its pages and size, when it was published, how far you've read and its summary. **Read** opens the book (**Continue** once you've started, **Read Again** once you've finished), and closing the book brings you back to its page. The **Mark as Read** button beside it, a book with a tick, marks the book read or unread.
+
+The publication date comes from the server, or from the file itself for a comic (CBZ) or EPUB on a share. It's as exact as they know: a day, a month or just a year. When neither has one, the page leaves it out.
 
 <div class="shot" markdown="0">
-<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/book-page.png" alt="A book's page on an iPhone 18 Pro Max: the cover of The Gift of the Magi beside its title, author, format and Unread mark, with a wide Read button and the Mark as Read button beside it, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/book-page.png" alt="The Gift of the Magi's page on an iPhone 18 Pro Max: its cover beside the title, author, format and Published 2005, with a wide Read button and the Mark as Read button, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
 </div>
 
 Each book's cover in the list has a **Read** button too, which opens the book straight away without its page: a labelled button on big covers, a round one on small covers and in a list.
