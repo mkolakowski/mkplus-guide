@@ -110,7 +110,7 @@ A series page shows its cover and name, a line with how many volumes and chapter
 
 On an iPhone Duo open on its side, the series' details fill the left screen and its books the right. On an iPhone Duo or iPad, a series page opens on a card with the series' colors, and the strip beside it keeps your Home's colors. To have the series' colors fill the strip and the band above the card too, turn on Settings → **Catalogs** → **Series Color Around the Card**.
 
-Each book in the list says how far you've got: **Read** with a check mark in a circle, the page you're on (**Page 12 of 40**) with a half-filled circle, or **Unread** with a dot. The same goes for a folder of comics on a share.
+Each book in the list says how far you've got: **Read** with a check mark in a circle, the page you're on (**Page 12 of 40**) with a half-filled circle, or **Unread** with a dot. After it comes the date it was published, where the catalog knows. The same goes for a folder of comics on a share.
 
 Swipe right on a book to mark it read, or unread if it's read. To mark several, tap **Select**, tap the books, then **Mark Read or Unread** at the bottom. Pressing and holding a book offers **Mark as Read** and **Mark as Unread** too. Kavita and Komga keep the change, so it shows in their own apps. If you'd rather not have the swipe, turn off Settings → **Catalogs** → **Swipe to Mark Read**.
 
@@ -127,6 +127,8 @@ If you'd rather not have series pages, turn off Settings → **Catalogs** → **
 Tapping a book opens its page, the way a movie opens its own: the cover, title and author, the series it's in and where, its pages and size, when it was published, how far you've read and its summary. **Read** opens the book (**Continue** once you've started, **Read Again** once you've finished), and closing the book brings you back to its page. The **Mark as Read** button beside it, a book with a tick, marks the book read or unread.
 
 The publication date comes from the server, or from the file itself for a comic (CBZ) or EPUB on a share. It's as exact as they know: a day, a month or just a year. When neither has one, the page leaves it out.
+
+A catalog's books show it before you open them too: the year on covers and cards, the full date in a list. Kavita and Komga are asked about each book as it comes into view, so it can appear a moment later. To keep it to the book's page, turn off Settings → **Catalogs** → **Published Dates in Lists**. Books in a folder on a share show it only on their page.
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/book-page.png" alt="The Gift of the Magi's page on an iPhone 18 Pro Max: its cover beside the title, author, format and Published 2005, with a wide Read button and the Mark as Read button, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>

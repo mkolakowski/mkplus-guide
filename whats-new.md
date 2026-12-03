@@ -12,6 +12,28 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Publication dates on covers and in lists
+
+_Version 1.453.0 · 2 December 2026_
+
+- A catalog's books show the year they were published on covers and cards, and the full date in a list.
+- Published Dates in Lists (Settings → Catalogs) turns it off.
+
+<details markdown="1">
+<summary>Everything in 1.453.0</summary>
+
+**New**
+
+- A catalog's books show when they were published before you open them: the year on covers and cards, the full date in a list. On Kavita and Komga it can appear a moment later. Books in a folder on a share still show it on their page.
+- Published Dates in Lists, in Settings → Catalogs, keeps the date to the book's page when it's off.
+
+**Fixed**
+
+- A shelf that isn't one series, such as Storyteller's All Books, no longer says "Since" and a year.
+- On a book's card, the Read button no longer covers the end of the line under the title.
+
+</details>
+
 ### When a book or manga was published
 
 _Version 1.452.0 · 2 December 2026_
