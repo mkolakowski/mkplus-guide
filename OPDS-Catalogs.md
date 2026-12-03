@@ -128,7 +128,7 @@ Tapping a book opens its page, the way a movie opens its own: the cover, title a
 
 The publication date comes from the server, or from the file itself for a comic (CBZ) or EPUB on a share. It's as exact as they know: a day, a month or just a year. When neither has one, the page leaves it out.
 
-A catalog's books show it before you open them too: the year on covers and cards, the full date in a list. Kavita and Komga are asked about each book as it comes into view, so it can appear a moment later. To keep it to the book's page, turn off Settings → **Catalogs** → **Published Dates in Lists**. Books in a folder on a share show it only on their page.
+A catalog's books show it before you open them too: the full date in a list, on cards and in the carousel, the year under a grid's covers. Kavita and Komga are asked about each book as it comes into view, so it can appear a moment later. To keep it to the book's page, turn off Settings → **Catalogs** → **Published Dates in Lists**. Books in a folder on a share show it only on their page.
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/book-page.png" alt="The Gift of the Magi's page on an iPhone 18 Pro Max: its cover beside the title, author, format and Published 2005, with a wide Read button and the Mark as Read button, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>

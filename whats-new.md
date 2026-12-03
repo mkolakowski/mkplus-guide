@@ -12,6 +12,21 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Full publication dates on cards and in the carousel
+
+_Version 1.453.1 · 2 December 2026_
+
+- A catalog's books show their full publication date on cards and in the carousel, as in a list.
+
+<details markdown="1">
+<summary>Everything in 1.453.1</summary>
+
+**Changed**
+
+- A book's card and its carousel cover show the full date it was published, not only the year. Grids keep the year under the covers.
+
+</details>
+
 ### Publication dates on covers and in lists
 
 _Version 1.453.0 · 2 December 2026_
