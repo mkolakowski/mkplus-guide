@@ -87,7 +87,7 @@ The Duo folds, and the app notices how it's held: closed, open, and partly folde
 - In a folder, **Compact Cards** (File Browsing) makes the Cards layout half as tall, so twice as many fit. **Filter and Play Buttons** (Home Screen) gives a folder's filter and **Play All** their own buttons down the side of the bar. Off, they share one **Options** menu. **More Menu When Short** tucks the least-used buttons into a **More** menu where they don't all fit. **Select Button** puts **Select** down the side too; it's off to start with, and pressing and holding a file still offers **Select**.
 - A card (a folder or movie that slides up) runs up to the strip. A series opened from a library slides up as a card over it. The tab bar stays where it is while a card slides up or goes, and only its buttons change. Settings → File Browsing → **Cards on the iPhone Duo**, with Show Advanced Settings on, lets each posture use **Card** or **Full Screen**.
 - A video keeps its controls clear of the strip. A book shows one page.
-- On a book server's series page, **Series Buttons in the Strip** (Settings → Catalogs) moves Mark as Read, Auto-Download and Home into the strip.
+- On a book server's series page, **Series Buttons in the Strip** (Settings → Catalogs) moves Mark as Read, Sync and Home into the strip.
 
 ### Unfolded
 
@@ -128,7 +128,7 @@ Upright, and bent so the fold runs across, the Duo can stand on a table. **Table
 - A book shows two pages side by side upright as well as on its side, because **Two Pages When Upright** is on to start with on an iPad.
 - On a book server's series page, with the iPad on its side, **Series Details Beside the List** (Settings → Catalogs) puts the series' details in a column beside its books, as on the Duo. Upright, they stay above the list.
 
-  <img src="images/ipad-air-11/books-series-side.png" width="520" alt="A series on an iPad Air on its side: the cover, title, details, Continue button and Mark Read, New Ones and Home in a column on the left, the chapters beside it">
+  <img src="images/ipad-air-11/books-series-side.png" width="520" alt="A series on an iPad Air on its side: the cover, title, details, Continue button and Mark Read, Sync and Home in a column on the left, the chapters beside it">
 
 - On its side, Settings keeps its list of pages on the left and the page you pick on the right, as on the Duo. Switch it with **Two Columns on Its Side** (Settings → Settings Display). Upright, in a narrow Split View window, or with **Large Settings** off, Settings is one column.
 

@@ -87,6 +87,7 @@ A show's page works the same way, with seasons and episodes added.
 - At the end of the row, a tick means you've watched it. Otherwise there's a download button. Tap it to keep the episode on your iPhone.
 - Press and hold an episode for **Mark Watched** or **Mark Unwatched** and **Download** or **Remove Download**.
 - **Watched** and **Favorite** apply to the whole show.
+- **Sync** keeps the show on your iPhone as new episodes arrive, and the round button at the end of the season chips does the same for one season. See [Keep a show or series in sync](Browsing.html#keep-a-show-or-series-in-sync).
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/jellyfin-episodes.png" alt="A show's episodes under a row of season chips, Season 1 picked, a tick or a download button at the end of each row, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>

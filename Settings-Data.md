@@ -13,7 +13,7 @@ nav_order: 4
 <button type="button" data-device="duo-open-side" aria-pressed="false">iPhone Duo — open, on its side</button>
 </div>
 
-This group is about keeping your setup safe and your iPhone tidy: **iCloud Backup**, **Backup**, **Privacy** and **Storage**. None of its pages has advanced settings.
+This group is about keeping your setup safe and your iPhone tidy: **iCloud Backup**, **Backup**, **Privacy**, **Downloads** and **Storage**. None of its pages has advanced settings.
 
 ## iCloud Backup
 
@@ -66,6 +66,14 @@ Restoring replaces every server, Home and setting on this iPhone with the backup
 ## Privacy
 
 Settings → **Privacy** is where you lock the app and keep private servers private. It holds **Require Face ID**, **Face ID to Edit Servers**, **Hide Private Titles on Lock Screen**, the switches for locked Homes and private servers, and the **Activity Log**, the app's private record of what went wrong, which **Provide Feedback** can attach. On an iPhone without Face ID these say Touch ID or Passcode. [Privacy and Face ID](Privacy-and-Face-ID.html) goes through all of it.
+
+## Downloads
+
+Settings → **Downloads** sets how **Sync** keeps shows and series on your iPhone (see [Keep a show or series in sync](Browsing.html#keep-a-show-or-series-in-sync)):
+
+- **Sync on Mobile Data** lets a sync download on mobile data, a hotspot or in Low Data Mode. It's off to start with, so a sync waits for Wi-Fi.
+- **The Next** sets how many **The Next** keeps, from 1 to 10, for every series. It starts at 3.
+- **Leave Free** is the room a sync always leaves on your iPhone: 2, 5, 10 or 20 GB, 5 to start with. With less free than that, nothing new downloads, and **Downloads** says so.
 
 ## Storage
 

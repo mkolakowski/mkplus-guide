@@ -38,7 +38,7 @@ The list is in groups, top to bottom:
 - **Home & Browsing**: **Home Screen**, **Server List** and **File Browsing**. See [Home & Browsing](Settings-Home-Browsing.html).
 - **Controls**: the three layout editors, below.
 - **Media**: **Video Playback**, **Jellyfin**, **Catalogs**, **Reading** and **Image Viewer**. See [Media](Settings-Media.html).
-- **Data & Privacy**: **iCloud Backup**, **Backup**, **Privacy** and **Storage**. See [Data & Privacy](Settings-Data.html).
+- **Data & Privacy**: **iCloud Backup**, **Backup**, **Privacy**, **Downloads** and **Storage**. See [Data & Privacy](Settings-Data.html).
 - **Settings Display**: how Settings itself looks and behaves, below.
 - The rows at the bottom, which are for help and feedback, below.
 
@@ -116,7 +116,7 @@ In TestFlight you can also take a screenshot and tap **Share Beta Feedback**.
 - [General](Settings-General.html): Appearance, the Changelog and the What's New popup
 - [Home & Browsing](Settings-Home-Browsing.html): Home Screen, Server List and File Browsing
 - [Media](Settings-Media.html): video, Jellyfin, book servers, reading and pictures
-- [Data & Privacy](Settings-Data.html): iCloud Backup, Backup, Privacy and Storage
+- [Data & Privacy](Settings-Data.html): iCloud Backup, Backup, Privacy, Downloads and Storage
 - [On your device](Devices.html): what's different on an iPhone Duo, a small iPhone and an iPad
 
 ---

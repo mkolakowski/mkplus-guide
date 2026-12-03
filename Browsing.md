@@ -136,13 +136,31 @@ Tap **Select**, then tap files to tick them. **Select All** ticks everything in 
 
 **Downloads** keeps things on your iPhone so you can use them without a connection. Press and hold a Jellyfin movie, episode or song and choose **Download**; press and hold an album or a playlist and choose **Download Album** or **Download Playlist** to save all its songs. For a book on a book server, choose **Download to Read Offline**, or **Download to Listen Offline** for one that is only an audiobook.
 
-The **Downloads** tab lists what's saved, in groups: **Downloading**, **Ready to Watch**, **Ready to Listen** (songs and audiobooks, which play in the music player) and **Ready to Read**, where a book you've started says how far you've read ("25% read", with a bar along its cover) or that it's finished. A series set to download automatically appears under **Auto-Downloading**. Copies made with the player's copy buttons are listed at the top, under **Copies** (see [Copy buttons](Video-Player.html#copy-buttons)). Where you got to is sent back to the server as soon as it can be reached, unless you've got further on another device in the meantime. To get rid of one, press and hold it and choose **Remove Download**.
+The **Downloads** tab lists what's saved, in groups: **Downloading**, **Ready to Watch**, **Ready to Listen** (songs and audiobooks, which play in the music player) and **Ready to Read**, where a book you've started says how far you've read ("25% read", with a bar along its cover) or that it's finished. Shows, seasons and series you keep in sync appear under **Keep in Sync**. Copies made with the player's copy buttons are listed at the top, under **Copies** (see [Copy buttons](Video-Player.html#copy-buttons)). Where you got to is sent back to the server as soon as it can be reached, unless you've got further on another device in the meantime. To get rid of one, press and hold it and choose **Remove Download**.
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/downloads.png" alt="The Downloads tab, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
 <div class="shot-variant shot-duo-front"><img src="images/duo-front/downloads.png" alt="The Downloads tab, on the iPhone Duo, closed" loading="lazy"><div class="shot-label">iPhone Duo — closed</div></div>
 <div class="shot-variant shot-duo-open-side"><img src="images/duo-open-side/downloads.png" alt="The Downloads tab, on the iPhone Duo, open on its side" loading="lazy"><div class="shot-label">iPhone Duo — open, on its side</div></div>
 </div>
+
+### Keep a show or series in sync
+
+**Sync** keeps a Jellyfin show, one of its seasons, or a manga or book series on your iPhone and follows the server as it changes. On a show's page it's the tile beside **Favorite** and **Home**. For a season, it's the round button at the end of the season chips. On a series page it sits under the read button, between **Mark Read** and **Home**.
+
+Tap **Sync** and choose what it keeps:
+
+- **Everything**: every episode or book, kept.
+- **Unwatched** or **Unread**: what you haven't finished. One you finish goes a day later.
+- **The Next 3**: the next few from where you're up to. Settings → **Downloads** → **The Next** sets how many.
+- **New Ones Only**: only what arrives from now on.
+- **Off**: stops following. What's on your iPhone stays.
+
+Once it's on, the button is filled in and says what it keeps, such as **Next 3**. The sheet also says how many are on your iPhone, how much room they take and when it last checked.
+
+A sync checks when MK Plus opens or comes back, and now and then in the background. It downloads only on Wi-Fi, and not in Low Data Mode, unless you turn on Settings → **Downloads** → **Sync on Mobile Data**. It stops downloading when your iPhone has less free space than **Leave Free**, and **Downloads** says so. A download that fails is tried again up to three times.
+
+What you downloaded yourself always stays. A sync never removes an episode or book that's open, or one whose place hasn't reached the server yet. If you remove one of its downloads, it isn't downloaded again. Tap a show or series under **Keep in Sync** to change what it keeps, or swipe it to stop.
 
 ## Good to know
 

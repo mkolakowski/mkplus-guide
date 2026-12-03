@@ -12,6 +12,32 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Keep shows, seasons and series in sync
+
+_Version 1.456.0 · 3 December 2026_
+
+- Tap Sync on a show, a season or a manga or book series to keep it on your iPhone: everything, what you haven't finished, the next few, or only new ones.
+- Finished ones go a day later, and what you downloaded yourself always stays.
+- Syncs wait for Wi-Fi and leave room free: both are in Settings → Downloads.
+
+<details markdown="1">
+<summary>Everything in 1.456.0</summary>
+
+**New**
+
+- Sync, on a show's page, at the end of a season's chips and on a series page, opens Keep in Sync: Everything, Unwatched or Unread, The Next 3 or New Ones Only. Once on, the button says what it keeps.
+- Syncs check when the app opens or comes back, and now and then in the background.
+- Sync on Mobile Data, in Settings → Downloads, lets a sync download away from Wi-Fi.
+- The Next, in Settings → Downloads, sets how many The Next keeps.
+- Leave Free, in Settings → Downloads, is the room a sync always leaves on your iPhone. Downloads says when a sync is paused for room.
+
+**Changed**
+
+- New Ones is now New Ones Only in Keep in Sync, and it waits for Wi-Fi too, unless Sync on Mobile Data is on.
+- A download a sync started that fails is tried again up to three times.
+
+</details>
+
 ### Keyboard keys and double tap for readaloud books
 
 _Version 1.455.0 · 3 December 2026_
