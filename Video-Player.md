@@ -46,6 +46,7 @@ Turn your iPhone on its side and the video fills the screen. The controls rearra
 ## Gestures
 
 - **Tap** shows or hides the controls. With Settings → Video Playback → Gestures & Buttons → **Tap to Pause** on, a tap in the middle of the picture pauses or plays instead. A tap near the left or right edge still just shows or hides the controls.
+- **A keyboard** works too: Space plays and pauses, the left and right arrows skip back and forward 10 seconds, Page Up and Page Down go to the previous and next video, the up and down arrows show or hide the controls, and Escape closes the video. Settings → Reading → **Turning Pages** → **Page Turners** changes what each key does.
 - **Double tap** zooms in on the spot you tapped. Double tap again to zoom back out.
 - **Drag sideways** anywhere on the picture to scrub, the same as dragging the timeline.
 - **Press and hold** while a video plays to watch it at double speed. Let go and it returns to the speed it was at. It does nothing while the video is paused.

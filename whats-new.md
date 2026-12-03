@@ -12,6 +12,48 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Keyboard keys and double tap for readaloud books
+
+_Version 1.455.0 · 3 December 2026_
+
+- Double-tap a sentence in a readaloud book to play the recording from there.
+- With a keyboard, Space plays and pauses and the arrows skip, in a readaloud book once it's playing and in Now Playing.
+
+<details markdown="1">
+<summary>Everything in 1.455.0</summary>
+
+**New**
+
+- Double Tap to Play From There: double-tap a sentence in a readaloud book and its recording plays from it, even when paused or not started. A single tap on the text takes a moment longer because of it.
+- Keyboard Plays Narration: once a readaloud book's recording has started, Space plays and pauses and the left and right arrows skip back and forward. Before that they turn pages, as before.
+- Music and audiobooks in Now Playing take the same keys as videos: Space, the arrows, Page Up and Page Down, and Escape.
+
+**Fixed**
+
+- A paused readaloud book should no longer go back to the start of its chapter when you come back to the app on an iPad. If it still does, please send feedback with Debug Logging on.
+
+</details>
+
+### Split screen for readaloud books
+
+_Version 1.454.0 · 3 December 2026_
+
+- On an iPad and the unfolded iPhone Duo, a readaloud book can show its text in half the screen and its cover and large media controls in the other: tap Split Screen in the book's controls.
+- Bend the iPhone Duo like a laptop and it happens by itself, with the text above the fold.
+
+<img src="images/duo-open-side/readaloud-split.png" width="300" alt="A readaloud book split on an unfolded iPhone Duo on its side: the text with the spoken sentence highlighted on the left, and on the right the cover, title, chapter, timeline and large Read Aloud buttons">
+
+<details markdown="1">
+<summary>Everything in 1.454.0</summary>
+
+**New**
+
+- Split Screen in Readaloud Books: the text and its highlight in one half, the cover, timeline and your Read Aloud buttons, larger, in the other. They're side by side on its side and one above the other upright. The Split Screen button in the book's controls is the same switch.
+- Laptop Mode in Readaloud Books: bent like a laptop, the iPhone Duo puts the text above the fold and the media controls below it.
+- Split Screen Controls on the Left, in Settings → Reading → Turning Pages, swaps the halves.
+
+</details>
+
 ### Full publication dates on cards and in the carousel
 
 _Version 1.453.1 · 2 December 2026_

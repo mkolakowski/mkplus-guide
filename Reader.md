@@ -116,6 +116,7 @@ Where you tap decides what happens. Pick a layout under **Tap Zones** in Reading
 ## Keyboards, page turners and volume buttons
 
 - A keyboard works: Space, Return, the down arrow and Page Down go forward, the up arrow and Page Up go back, and Escape closes the book.
+- In a readaloud book whose recording has started, Space plays and pauses it and the left and right arrows skip back and forward 10 seconds (30 when that's the skip button among your Read Aloud buttons). Before it starts, they turn pages as above. To keep them turning pages, turn off Settings → Reading → **Turning Pages** → **Keyboard Plays Narration**; a key you've given something else in **Page Turners** keeps that.
 - Bluetooth page turners, clickers, foot pedals and game controllers work too. Settings → Reading → **Turning Pages** → **Page Turners** lets you choose what each of their buttons does: tap an action, then **Add Button** and press the button on your device.
 - **Volume Buttons** turns the page with your iPhone's volume buttons while a book is open. **Down Turns Forward** is how most reading apps do it.
 - **Auto Turn Every** turns pages on its own. Put the **Auto Turn** button in the controls to start and stop it.
@@ -169,10 +170,16 @@ Some EPUBs carry their own recording, with each sentence marked as it's spoken. 
 - Above the row of buttons, as in the video player, a timeline shows the chapter: the time played and the time left. Drag it to move through the chapter. The sleep timer and the speed sit at its ends.
 - It keeps playing when you lock your iPhone or switch apps, and the Lock Screen shows the book with play, pause and skip. Your place moves with it, and the page turns to where it got to when you come back. Unfold or fold an iPhone Duo while it plays and the page shows the sentence being read, still marked.
 - The speed and the sleep timer (the moon) work as they do for the iPhone's voice.
+- **Double-tap a sentence** to play the recording from there, whether it was playing, paused or not started yet. Because of this, a single tap on the text takes a moment longer to turn the page or show the controls. To turn it off, use Settings → Reading → **Turning Pages** → **Double Tap to Play From There**.
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/readaloud-narration.png" alt="The Gift of the Magi playing its own narration in the reader on an iPhone 18 Pro Max, with the spoken sentence highlighted and the Read Aloud controls along the bottom: the chapter's timeline above a row of five buttons of one size, Previous Chapter, Previous Sentence, Pause, Next Sentence and Next Chapter, with the sleep timer and speed at the timeline's ends, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
 </div>
+
+On an iPad and the unfolded iPhone Duo, tap **Split Screen** in the book's controls to put the text in half the screen and the cover, the timeline and your Read Aloud buttons, larger, in the other. They sit side by side with the device on its side, and the text goes above the controls with it upright. The button, now **Whole Page**, goes back, and MK Plus remembers which you left it on. Bend an iPhone Duo like a laptop and the split happens by itself, with the text above the fold. To turn that off, or to put the controls on the left, use Settings → Reading → **Turning Pages** → **Laptop Mode in Readaloud Books** and **Split Screen Controls on the Left**.
+
+<img src="images/duo-open-side/readaloud-split.png" width="520" alt="A readaloud book on an unfolded iPhone Duo on its side: the text with the spoken sentence highlighted on the left, and on the right the cover, title, timeline and large Read Aloud buttons">
+<br><sub>iPhone Duo, unfolded on its side</sub>
 
 To have a catalog's readaloud books start playing as they open, turn on **Play Narration When a Book Opens** on its page: see [Storyteller](OPDS-Catalogs.html#storyteller). To have these books read in the iPhone's voice instead, turn off Settings → Reading → **Turning Pages** → **Use the Book's Narration**.
 
