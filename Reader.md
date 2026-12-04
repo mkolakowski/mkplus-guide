@@ -116,7 +116,7 @@ Where you tap decides what happens. Pick a layout under **Tap Zones** in Reading
 ## Keyboards, page turners and volume buttons
 
 - A keyboard works: Space, Return, the down arrow and Page Down go forward, the up arrow and Page Up go back, and Escape closes the book.
-- In a readaloud book whose recording has started, Space plays and pauses it and the left and right arrows skip back and forward 10 seconds (30 when that's the skip button among your Read Aloud buttons). Before it starts, they turn pages as above. To keep them turning pages, turn off Settings → Reading → **Turning Pages** → **Keyboard Plays Narration**; a key you've given something else in **Page Turners** keeps that.
+- In a readaloud book, Space plays and pauses its recording, and starts it from the page you're on if it isn't playing yet. Once it has started, the left and right arrows skip back and forward 10 seconds (30 when that's the skip button among your Read Aloud buttons); before that, they turn pages as above. To keep them turning pages, turn off Settings → Reading → **Turning Pages** → **Keyboard Plays Narration**; a key you've given something else in **Page Turners** keeps that.
 - Bluetooth page turners, clickers, foot pedals and game controllers work too. Settings → Reading → **Turning Pages** → **Page Turners** lets you choose what each of their buttons does: tap an action, then **Add Button** and press the button on your device.
 - **Volume Buttons** turns the page with your iPhone's volume buttons while a book is open. **Down Turns Forward** is how most reading apps do it.
 - **Auto Turn Every** turns pages on its own. Put the **Auto Turn** button in the controls to start and stop it.

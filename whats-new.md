@@ -12,6 +12,21 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Space starts the narration
+
+_Version 1.456.2 · 4 December 2026_
+
+- Press Space in a readaloud book to start its narration from the page you're on, then again to pause.
+
+<details markdown="1">
+<summary>Everything in 1.456.2</summary>
+
+**Changed**
+
+- Space starts a readaloud book's narration from the page you're on, even before you've pressed Play; press it again to pause. The arrows still turn pages until it starts.
+
+</details>
+
 ### Keep shows, seasons and series in sync
 
 _Version 1.456.0 · 3 December 2026_
