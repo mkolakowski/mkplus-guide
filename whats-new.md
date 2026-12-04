@@ -20,6 +20,8 @@ _Version 1.456.0 · 3 December 2026_
 - Finished ones go a day later, and what you downloaded yourself always stays.
 - Syncs wait for Wi-Fi and leave room free: both are in Settings → Downloads.
 
+<img src="images/iphone-18-pro-max/keep-in-sync.png" width="300" alt="Keep in Sync on an iPhone 18 Pro Max: a panel over the Tide Pages series page with Off, Everything, Unread, The Next 3 (ticked), and New Ones Only, and a card under it saying one chapter is on this iPhone and it waits for Wi-Fi">
+
 <details markdown="1">
 <summary>Everything in 1.456.0</summary>
 
@@ -351,7 +353,7 @@ _Version 1.443.0 · 30 November 2026_
 - On the open iPhone Duo on its side, a series' details fill the left screen and its books the right.
 - A swipe along a folder's Carousel always stops with a cover in the middle.
 
-<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max, its page in a deep red taken from its red cover: the cover, name and details, a Continue Chapter 2 button across the page with Mark Read, New Ones and Home under it, the summary, and All Chapters">
+<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max, its page in a deep red taken from its red cover: the cover, name and details, a Continue Chapter 2 button across the page with Mark Read, Sync and Home under it, the summary, and All Chapters">
 
 <details markdown="1">
 <summary>Everything in 1.443.0</summary>
@@ -546,7 +548,7 @@ _Version 1.432.0 · 27 November 2026_
 - Mark Read, New Ones and Home sit under the read button, each with its name.
 - On the iPhone Duo and iPad, the strip beside a series' card keeps your Home's colors. Turn on Series Color Around the Card to fill it with the series' instead.
 
-<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max: its cover, name and two lines of details, a Continue Chapter 2 button across the page with Mark Read, New Ones and Home under it, the summary, and All Chapters listing each chapter with its read mark and a round Read button">
+<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max: its cover, name and two lines of details, a Continue Chapter 2 button across the page with Mark Read, Sync and Home under it, the summary, and All Chapters listing each chapter with its read mark and a round Read button">
 
 <details markdown="1">
 <summary>Everything in 1.432.0</summary>

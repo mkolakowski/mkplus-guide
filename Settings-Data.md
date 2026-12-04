@@ -69,6 +69,12 @@ Settings → **Privacy** is where you lock the app and keep private servers priv
 
 ## Downloads
 
+<div class="shot" markdown="0">
+<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/settings-downloads.png" alt="Settings → Downloads, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+<div class="shot-variant shot-duo-front"><img src="images/duo-front/settings-downloads.png" alt="Settings → Downloads, on the iPhone Duo, closed" loading="lazy"><div class="shot-label">iPhone Duo — closed</div></div>
+<div class="shot-variant shot-duo-open-side"><img src="images/duo-open-side/settings-downloads.png" alt="Settings → Downloads, on the iPhone Duo, open on its side" loading="lazy"><div class="shot-label">iPhone Duo — open, on its side</div></div>
+</div>
+
 Settings → **Downloads** sets how **Sync** keeps shows and series on your iPhone (see [Keep a show or series in sync](Browsing.html#keep-a-show-or-series-in-sync)):
 
 - **Sync on Mobile Data** lets a sync download on mobile data, a hotspot or in Low Data Mode. It's off to start with, so a sync waits for Wi-Fi.
