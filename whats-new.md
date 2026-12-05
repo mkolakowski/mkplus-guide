@@ -12,6 +12,24 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Delete a whole show at once
+
+_Version 1.458.0 · 4 December 2026_
+
+- Swipe a show or series in Downloads to delete all of its downloads.
+- It asks first, saying how many there are and how much room you get back.
+
+<img src="images/iphone-18-pro-max/settings-downloads.png" width="300" alt="Settings → Downloads on an iPhone 18 Pro Max, with Group by Show and Series and Swipe to Delete a Whole Show both on">
+
+<details markdown="1">
+<summary>Everything in 1.458.0</summary>
+
+**New**
+
+- Swipe to Delete a Whole Show: swipe a show's or series' row in Downloads and tap Delete. Turn it off in Settings → Downloads.
+
+</details>
+
 ### Downloads by show and series
 
 _Version 1.457.0 · 4 December 2026_

@@ -78,6 +78,7 @@ Settings → **Privacy** is where you lock the app and keep private servers priv
 Settings → **Downloads** sets how the **Downloads** tab lists what's saved, and how **Sync** keeps shows and series on your iPhone (see [Keep a show or series in sync](Browsing.html#keep-a-show-or-series-in-sync)):
 
 - **Group by Show and Series** lists a show's episodes, and a book series' chapters or books, as one row that opens to them (see [Downloads for offline](Browsing.html#downloads-for-offline)). It's on to start with; off, every download has its own row.
+- **Swipe to Delete a Whole Show** lets you swipe a show's or series' row to delete all of its downloads at once. It asks first, saying how many there are and how much room that frees. It's on to start with.
 - **Sync on Mobile Data** lets a sync download on mobile data, a hotspot or in Low Data Mode. It's off to start with, so a sync waits for Wi-Fi.
 - **The Next** sets how many **The Next** keeps, from 1 to 10, for every series. It starts at 3.
 - **Leave Free** is the room a sync always leaves on your iPhone: 2, 5, 10 or 20 GB, 5 to start with. With less free than that, nothing new downloads, and **Downloads** says so.
