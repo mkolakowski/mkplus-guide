@@ -12,6 +12,30 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Downloads by show and series
+
+_Version 1.457.0 · 4 December 2026_
+
+- Downloads lists each show and book series as one row, saying how many episodes or chapters it has and what Sync keeps.
+- Tap it for its episodes under their seasons; on the iPhone Duo open on its side they open beside the list.
+- Prefer every download on its own row? Turn off Group by Show and Series in Settings → Downloads.
+
+<img src="images/iphone-18-pro-max/downloads.png" width="300" alt="Downloads on an iPhone 18 Pro Max: Night Ferry as one row saying 7 episodes, 3 seasons, 2.2 MB and Keeps Unwatched, Quiet Orbit and Salt & Static below it, and under Ready to Read the Tide Pages series as one row saying 2 chapters, 1 unread and Keeps the Next 3">
+
+<details markdown="1">
+<summary>Everything in 1.457.0</summary>
+
+**New**
+
+- Downloads groups a show's episodes and a book series' chapters into one row that opens to them, with the episodes under their seasons.
+- Group by Show and Series, in Settings → Downloads, turns the grouping off.
+
+**Changed**
+
+- The Retry button on a failed download is easier to tap.
+
+</details>
+
 ### Space starts the narration
 
 _Version 1.456.2 · 4 December 2026_
