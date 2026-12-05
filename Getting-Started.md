@@ -60,7 +60,7 @@ The bar is small, so it grows when you touch it. Put a finger on it and slide, o
 <div class="shot-variant shot-duo-front"><img src="images/duo-front/tab-bar-magnifier.png" alt="The tab bar grown by Magnify on Hold, with the glass bubble over Downloads, on the iPhone Duo, closed" loading="lazy"><div class="shot-label">iPhone Duo — closed</div></div>
 </div>
 
-To turn it off, switch off Settings → Home Screen → **Magnify on Hold**. The bar then only takes taps. With Reduce Motion on, the bar fades in instead of growing. With VoiceOver on, the bar doesn't grow: you already reach each tab by swiping.
+To turn it off, switch off Settings → Home Screen → **Magnify on Hold**. The bar then only takes taps. With Reduce Motion on, the bar fades in instead of growing. With VoiceOver on, the bar doesn't grow: you already reach each tab by swiping. With VoiceOver on, VoiceOver reads only the tab you're on, and a tab you go back to starts again from its top.
 
 ### Add a server from the Servers tab
 
