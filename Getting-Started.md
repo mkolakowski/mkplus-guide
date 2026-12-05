@@ -103,7 +103,7 @@ It finds SMB shares and Jellyfin servers. With Settings → Server List → **Fi
 
 ### After you save
 
-With Settings → Home Screen → **Add Widgets for New Servers** on, a new server lands on your first Home with its tiles and shelves already in place. A Jellyfin server also gets **Continue Watching** and **Next Up**, and a book server gets **Continue Reading**. You can change all of that later: see [Your Home](Home-Screen.html).
+With Settings → Home Screen → **Add Widgets for New Servers** on, a new server lands on your first Home with its tiles and shelves already in place. A Jellyfin server also gets **Continue Watching** and **Next Up**, and a book server gets **Continue Reading**. You can change all of that later: see [Your Home](Home-Screen.html). A Showcase Home takes no widgets, so nothing is added to one: add the server's libraries to it as rows.
 
 ## Open something
 
