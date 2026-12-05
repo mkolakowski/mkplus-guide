@@ -65,11 +65,13 @@ With Show Advanced Settings on, this page also has **Tap + for a Menu**, which m
 Tap a Home in the list to open its page.
 
 - **Name** renames it.
+- **Kind** is **Widgets** or **Showcase**: one title big at the top, with rows under it. Changing it loses nothing. See [Your Home](Home-Screen.html#showcase-homes).
 - **Look** has its **Theme** and its **Backdrop**: blurred artwork or a picture behind the Home. See [Your Home](Home-Screen.html#themes-and-backdrops).
-- **Saved Servers on Home** lists your saved servers under this Home's widgets.
+- **Saved Servers on Home** lists your saved servers under this Home's widgets. On a Showcase Home it's **Saved Servers Under the Rows**, off to start.
 - **Lock with Face ID** hides this Home's widgets behind Face ID once the app has been put away. On an iPhone without Face ID it says Touch ID, or your passcode.
 - **Show Private Servers** and **Always Hide Private Servers** decide whether private servers show on this Home. See [Privacy and Face ID](Privacy-and-Face-ID.html).
 - **Widgets** lists this Home's widgets. Tap one, or swipe it right, for its options, and swipe it left to remove it. **Reorder** lets you drag them into order, and **Add Widgets** adds more.
+- **Rows**, on a Showcase Home in place of Widgets, lists its rows the same way, with **Add Row**.
 - **Delete** (it carries the Home's name) removes the Home and its widgets. The servers and folders they showed stay as they are. It only shows when you have more than one Home.
 
 ## Server List

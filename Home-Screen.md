@@ -148,7 +148,7 @@ You can also manage a Home's widgets from its settings: press and hold the Home'
 
 Keep different things apart with separate Homes, such as one for video and one for books. Each Home has its own widgets, theme and backdrop.
 
-- **Make one**: press and hold a Home's name and choose **New Home**, then give it a name.
+- **Make one**: press and hold a Home's name and choose **New Home**. Give it a name, choose **Widgets** or **Showcase**, and tap **Create Home**.
 - **Build one from your libraries**: press and hold a Home's name and choose **Build a Home**. It makes a new Home with each server's tile, Continue Watching, Next Up and Continue Reading where they apply, and a Recently Added shelf for each movie, show, music and book library. A server that isn't there, or a kind of library you don't have, is left out. Private servers stay off it until you turn on Show Private Servers for that Home. The first server you add on a new install gets its Home the same way, and a Home with nothing on it offers **Build a Home** under its hint, to fill it.
 - **Switch**: tap a Home in the switch beside the big title. With Settings → Home Screen → **Single Home Name** on, only the Home you're on shows its name: swipe sideways to go to the next one, or press and hold the name for the list. The new Home slides in from the side its name is on (Settings → Home Screen → **Slide Between Homes**).
 - **Change or remove one**: press and hold its name for **Home Screen Settings**, **Theme**, **Lock with…** and **Delete**. Deleting a Home removes only its widgets. Your servers and folders stay as they are.
@@ -159,6 +159,20 @@ Keep different things apart with separate Homes, such as one for video and one f
 <div class="shot-variant shot-duo-front"><img src="images/duo-front/home-reading.png" alt="The Reading Home in the Paper theme on an iPhone 18 Pro Max: a Spotlight with the comic Tide Pages, Chapter 2, from Comics Shelf, with Read and Details, on the iPhone Duo, closed" loading="lazy"><div class="shot-label">iPhone Duo — closed</div></div>
 <div class="shot-variant shot-duo-open-side"><img src="images/duo-open-side/home-reading.png" alt="The Reading Home in the Paper theme on an iPhone 18 Pro Max: a Spotlight with the comic Tide Pages, Chapter 2, from Comics Shelf, with Read and Details, on the iPhone Duo, open on its side" loading="lazy"><div class="shot-label">iPhone Duo — open, on its side</div></div>
 </div>
+
+## Showcase Homes
+
+A Showcase Home has no widgets. One title sits big at the top, and under it are rows you choose: a library, a folder, **Jump Back In** (what you're partway through), **Up Next** (the next episode of each show) and **Continue Reading**. For now, the title at the top is the first one in the first row that has something in it.
+
+<div class="shot" markdown="0">
+<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-home.png" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme: one film big at the top with Resume and Details, over its rows, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+</div>
+
+- **Make one**: choose **Showcase** in **New Home**. It starts with Jump Back In, Up Next, Continue Reading and the libraries of your first Jellyfin server.
+- **Change its rows**: tap **Edit**, or press and hold a row, to open its settings. Under **Rows**, tap **Reorder** to drag them, swipe one left to remove it, or tap **Add Row**. Tap a row for its options: its name, how many it shows, what's under each cover, and for Jump Back In, Up Next and Continue Reading, which servers and libraries.
+- **From a library or folder**: **Add to Home** puts it on a Showcase Home as a row. A server itself can't be a row.
+- **Change its kind**: in the Home's settings, choose **Kind**. Nothing is lost. A Home changed to Showcase keeps the tiles and stacks it doesn't show, and they come back when you change it back.
+- **Saved Servers Under the Rows** and **Backdrop** are in its settings, both off to start. Its name, theme, lock and private servers work as on any Home.
 
 ## Themes and backdrops
 

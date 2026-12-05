@@ -12,6 +12,30 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Showcase Homes
+
+_Version 1.459.0 · 5 December 2026_
+
+- A new kind of Home: one title big at the top, with rows under it.
+- Choose Widgets or Showcase when you add a Home.
+- Pick its rows: libraries, folders, Jump Back In, Up Next and Continue Reading.
+
+<img src="images/iphone-18-pro-max/showcase-home.png" width="300" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme: one film big at the top with Resume and Details, over its rows of movies and what you're partway through">
+
+<details markdown="1">
+<summary>Everything in 1.459.0</summary>
+
+**New**
+
+- Showcase Homes, with rows you add, reorder and remove in the Home's settings.
+- Change a Home's kind any time without losing anything.
+
+**Changed**
+
+- New Home asks for a name and a kind in one sheet.
+
+</details>
+
 ### Delete a whole show at once
 
 _Version 1.458.0 · 4 December 2026_
