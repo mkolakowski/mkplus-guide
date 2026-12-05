@@ -167,6 +167,16 @@ A sync checks when MK Plus opens or comes back, and now and then in the backgrou
 
 What you downloaded yourself always stays. A sync never removes an episode or book that's open, or one whose place hasn't reached the server yet. If you remove one of its downloads, it isn't downloaded again. Tap a show or series under **Keep in Sync** to change what it keeps, or swipe it to stop.
 
+### When a server is out of reach
+
+With no connection, or when a Jellyfin or book server doesn't answer, its pages still open as you last saw them: a show's page with its seasons and episodes, a library, and a book series with its chapters. A bar at the top says **Offline** and when you last saw the page. What's on your iPhone opens and plays as usual. What isn't is grey, says **Not on iPhone**, and opens once the server can be reached again. In the **Servers** tab, a server that doesn't answer has a crossed-out Wi-Fi mark beside it.
+
+<div class="shot" markdown="0">
+<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/servers-offline.png" alt="Night Ferry's page on an iPhone 18 Pro Max with its server out of reach: a bar at the top saying Offline and when it was last seen, Season 1's first episode greyed with a Not on iPhone tag, and the other two episodes as usual, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+</div>
+
+A page you've never opened isn't there offline, so open the shows and series you want while you're connected. Your iPhone keeps these pages for as long as it has room for them. Where you got to, and what you finished, reach the server when it can be reached again.
+
 ## Good to know
 
 - Files on Jellyfin and book servers can't be moved, renamed or deleted from MK Plus. Do that on the server.

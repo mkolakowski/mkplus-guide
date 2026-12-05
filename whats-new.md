@@ -12,6 +12,30 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Your servers, even offline
+
+_Version 1.460.0 · 5 December 2026_
+
+- Shows and series you've opened still open when the server can't be reached.
+- What's on your iPhone plays; the rest is greyed until you're back.
+- The Servers tab shows which servers aren't answering.
+
+<img src="images/iphone-18-pro-max/servers-offline.png" width="300" alt="Night Ferry's page on an iPhone 18 Pro Max with its server out of reach: a bar at the top saying Offline and when it was last seen, Season 1's first episode greyed with a Not on iPhone tag, and the other two episodes as usual">
+
+<details markdown="1">
+<summary>Everything in 1.460.0</summary>
+
+**New**
+
+- Server pages open as last seen when the server's out of reach, marked Offline with the time.
+- A crossed-out Wi-Fi mark beside a server that isn't answering.
+
+**Changed**
+
+- Downloaded episodes play from your iPhone, even from the server's page.
+
+</details>
+
 ### Showcase Homes
 
 _Version 1.459.0 · 5 December 2026_
