@@ -12,6 +12,29 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Books and series open over their covers from a Showcase Home
+
+_Version 1.464.0 · 6 December 2026_
+
+- A book, series or readaloud book opened from a Showcase Home shows its cover over its own colours, with its facts below.
+- Read or Continue, Listen, Mark Read, Sync and Download sit right under the cover.
+- Pages Opened From a Showcase Home covers books too; Standard keeps today's pages.
+
+<img src="images/iphone-18-pro-max/showcase-book-page.png" width="300" alt="A comic's page opened from a Showcase Home on an iPhone 18 Pro Max: Tide Pages - Chapter 2 with its red cover over a wash of its own colour, its series, format, date and reading state as capsules, a Continue button, and the Mark Read and Download buttons">
+
+<details markdown="1">
+<summary>Everything in 1.464.0</summary>
+
+**New**
+
+- Books, series and readaloud books from a Showcase Home open over their covers.
+
+**Changed**
+
+- From a Showcase Home set to Floating, a book opens its page first instead of going straight into the reader.
+
+</details>
+
 ### Films and shows open over their artwork from a Showcase Home
 
 _Version 1.463.0 · 5 December 2026_
