@@ -56,6 +56,7 @@ Most of the tab bar's switches are greyed out while **Floating Tab Bar** is off.
 - **Slide Between Homes**: going to another Home, its widgets come in from the side its name is on and the old Home's leave the other way. Off, they cross-fade in place. With Reduce Motion on, they fade.
 - **Fit Shelves to the Screen** sizes the covers on Home's shelves to the screen, so none runs past the edge and a swipe along a shelf stops on every cover. Off, covers keep a fixed size and scroll freely.
 - **Blur the Side Covers** blurs the two covers beside a carousel's middle one, by **Carousel Blur** (from **Off** to heavy). Off, as it starts, they stay sharp and are dimmed. **Read Button on Carousels** puts a button on the middle cover, when it's a series, that reads or plays where you left off.
+- **Preview on Wi-Fi Only**: a Showcase Home whose **At the Top** is **Preview** plays its title only on Wi-Fi, not on mobile data or with Low Data Mode on. Off, it plays on any network. It's on to start with. See [Your Home](Home-Screen.html#showcase-homes).
 - **Ask to Sign In**: when a widget can't show what's on a server because its sign-in has run out, such as Cloudflare Access after a few weeks away, Home asks you to sign in to that server, once for each server. When you're signed in, the widgets fill. It's on to start with.
 
 With Show Advanced Settings on, this page also has **Tap + for a Menu**, which makes a tap on **+** offer both **Add Server** and **Add Widgets**, and **Floating Done Button**, which floats **Done** over the widgets while you edit a long Home.
@@ -71,7 +72,7 @@ Tap a Home in the list to open its page.
 - **Lock with Face ID** hides this Home's widgets behind Face ID once the app has been put away. On an iPhone without Face ID it says Touch ID, or your passcode.
 - **Show Private Servers** and **Always Hide Private Servers** decide whether private servers show on this Home. See [Privacy and Face ID](Privacy-and-Face-ID.html).
 - **Widgets** lists this Home's widgets. Tap one, or swipe it right, for its options, and swipe it left to remove it. **Reorder** lets you drag them into order, and **Add Widgets** adds more.
-- **At the Top**, on a Showcase Home: **Rotating** or **One Item** (**Preview** is coming). For Rotating, **Takes From** chooses the rows it turns through and **Turns Every** how often (5, 8 or 15 seconds, or Only by Hand); for One Item, **Title** is the one you put there with **Put at the Top**. See [Your Home](Home-Screen.html#showcase-homes).
+- **At the Top**, on a Showcase Home: **Rotating**, **Preview** or **One Item**. For Rotating and Preview, **Takes From** chooses the rows it turns through and **Turns Every** how often (5, 8 or 15 seconds, or Only by Hand); Preview also plays a film or episode you're watching silently, and shows **Preview on Wi-Fi Only**. For One Item, **Title** is the one you put there with **Put at the Top**. See [Your Home](Home-Screen.html#showcase-homes).
 - **Rows**, on a Showcase Home in place of Widgets, lists its rows the same way, with **Add Row**.
 - **Delete** (it carries the Home's name) removes the Home and its widgets. The servers and folders they showed stay as they are. It only shows when you have more than one Home.
 

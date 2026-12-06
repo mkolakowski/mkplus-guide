@@ -173,8 +173,13 @@ The title at the top fills the top of the screen with its artwork. Over it are w
 - **At the Top** is in the Home's settings:
   - **Rotating**, to start with, turns through the first title of each row, in your rows' order, up to five, and never the same title twice. The dots show where you are. Swipe across it to turn it yourself. **Takes From** chooses which rows it uses, and **Turns Every** how often it turns: 5, 8 or 15 seconds, or **Only by Hand**. With Reduce Motion or VoiceOver on, it turns only when you swipe.
   - **One Item** keeps one title at the top. Press and hold a title in any row and choose **Put at the Top**.
-  - **Preview**, which plays the title at the top silently, is coming.
+  - **Preview** turns as Rotating does, and after a moment on a film or episode you've started, or one that's next in Up Next, plays it in place of its artwork with no sound: from where you left off, or two minutes in, for up to 30 seconds, once each time you come to the Home. It doesn't change where you left off, and music or a book playing carries on. It stops when you scroll, swipe, turn your iPhone, open anything, go to another Home or leave the app. Books, and videos from a share, stay artwork; it plays titles from Jellyfin. It plays only on Wi-Fi unless you turn off Settings → Home Screen → **Preview on Wi-Fi Only**, and not when the system's Auto-Play Video Previews is off (Settings → Accessibility → Motion). Choose Rotating to turn previews off.
   - Music never goes at the top, and nothing from a private server this Home doesn't show.
+
+<div class="shot" markdown="0">
+<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-preview.png" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme whose At the Top is Preview: the film you're partway through playing silently in its artwork's place, under its name, Resume and Details, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+</div>
+
 - **Make one**: choose **Showcase** in **New Home**. It starts with Jump Back In, Up Next, Continue Reading and the libraries of your first Jellyfin server.
 - **Change its rows**: tap **Edit**, or press and hold a title and choose **Edit Rows**, to open its settings. Under **Rows**, tap **Reorder** to drag them, swipe one left to remove it, or tap **Add Row**. Tap a row for its options: its name, how many it shows, what's under each cover, and for Jump Back In, Up Next and Continue Reading, which servers and libraries.
 - **From a library or folder**: **Add to Home** puts it on a Showcase Home as a row. A server itself can't be a row.

@@ -12,6 +12,26 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Showcase Homes can play a silent preview
+
+_Version 1.462.0 · 5 December 2026_
+
+- Choose Preview in At the Top and the film or episode at the top plays silently in place of its artwork.
+- It picks up where you left off, for up to 30 seconds, and never changes your place.
+- It plays on Wi-Fi only unless you turn that off.
+
+<img src="images/iphone-18-pro-max/showcase-preview.png" width="300" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme whose At the Top is Preview: Harbor Lights, partway through, playing silently in its artwork's place under Jump Back In, its name, Resume and Details">
+
+<details markdown="1">
+<summary>Everything in 1.462.0</summary>
+
+**New**
+
+- At the Top: Preview, beside Rotating and One Item.
+- Settings → Home Screen → Preview on Wi-Fi Only.
+
+</details>
+
 ### A big, turning top for Showcase Homes
 
 _Version 1.461.0 · 5 December 2026_
