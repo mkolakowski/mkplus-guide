@@ -180,6 +180,12 @@ The title at the top fills the top of the screen with its artwork. Over it are w
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-preview.png" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme whose At the Top is Preview: the film you're partway through playing silently in its artwork's place, under its name, Resume and Details, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
 </div>
 
+- **Pages opened from it**: a movie or show opened from a Showcase Home opens on a page with its name, facts, **Resume** or **Play**, and its buttons (**Restart**, **Watched**, **Favorite**, **Download**, **Home** and, for a show, **Sync**) floating over its artwork, and the story, **More Like This**, seasons and cast below. In Settings → Home Screen, **Pages Opened From a Showcase Home** chooses **Floating** (to start with) or **Standard**, the page you get from a folder. Music, files from a share and anything opened from a widget Home or a folder open as before.
+
+<div class="shot" markdown="0">
+<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-media-page.png" alt="A film's page opened from a Showcase Home on an iPhone 18 Pro Max: Salt & Static over its artwork, with its year, rating, running time and genre as capsules, a Play button, and the Watched, Favorite and Downloaded buttons, above More Like This, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+</div>
+
 - **Make one**: choose **Showcase** in **New Home**. It starts with Jump Back In, Up Next, Continue Reading and the libraries of your first Jellyfin server.
 - **Change its rows**: tap **Edit**, or press and hold a title and choose **Edit Rows**, to open its settings. Under **Rows**, tap **Reorder** to drag them, swipe one left to remove it, or tap **Add Row**. Tap a row for its options: its name, how many it shows, what's under each cover, and for Jump Back In, Up Next and Continue Reading, which servers and libraries.
 - **From a library or folder**: **Add to Home** puts it on a Showcase Home as a row. A server itself can't be a row.

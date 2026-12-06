@@ -12,6 +12,26 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Films and shows open over their artwork from a Showcase Home
+
+_Version 1.463.0 · 5 December 2026_
+
+- A film or show opened from a Showcase Home shows its name, facts and buttons floating over its artwork.
+- Play, Watched, Favorite, Download and Sync work just as before.
+- Settings → Home Screen → Pages Opened From a Showcase Home chooses Floating or Standard.
+
+<img src="images/iphone-18-pro-max/showcase-media-page.png" width="300" alt="A film's page opened from a Showcase Home on an iPhone 18 Pro Max: Salt & Static over its artwork, with its year, rating, running time and genre as capsules, a Play button, and the Watched, Favorite and Downloaded buttons, above More Like This">
+
+<details markdown="1">
+<summary>Everything in 1.463.0</summary>
+
+**New**
+
+- A floating page for films and shows opened from a Showcase Home.
+- Settings → Home Screen → Pages Opened From a Showcase Home: Floating or Standard.
+
+</details>
+
 ### Showcase Homes can play a silent preview
 
 _Version 1.462.0 · 5 December 2026_
