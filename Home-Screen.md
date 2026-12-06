@@ -162,14 +162,21 @@ Keep different things apart with separate Homes, such as one for video and one f
 
 ## Showcase Homes
 
-A Showcase Home has no widgets. One title sits big at the top, and under it are rows you choose: a library, a folder, **Jump Back In** (what you're partway through), **Up Next** (the next episode of each show) and **Continue Reading**. For now, the title at the top is the first one in the first row that has something in it.
+A Showcase Home has no widgets. One title sits big at the top, and under it are rows you choose: a library, a folder, **Jump Back In** (what you're partway through), **Up Next** (the next episode of each show) and **Continue Reading**.
+
+The title at the top fills the top of the screen with its artwork. Over it are why it's there (Jump Back In, Continue Reading, New in Movies), its name, a line about it, how far along you are, and **Resume**, **Play**, **Read** or **Continue**, with **Details** beside it. A book shows its cover over its own colours.
 
 <div class="shot" markdown="0">
-<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-home.png" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme: one film big at the top with Resume and Details, over its rows, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-home.png" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme: a film's artwork fills the top of the screen, with its name, Resume, Details and dots over its foot, above the rows, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
 </div>
 
+- **At the Top** is in the Home's settings:
+  - **Rotating**, to start with, turns through the first title of each row, in your rows' order, up to five, and never the same title twice. The dots show where you are. Swipe across it to turn it yourself. **Takes From** chooses which rows it uses, and **Turns Every** how often it turns: 5, 8 or 15 seconds, or **Only by Hand**. With Reduce Motion or VoiceOver on, it turns only when you swipe.
+  - **One Item** keeps one title at the top. Press and hold a title in any row and choose **Put at the Top**.
+  - **Preview**, which plays the title at the top silently, is coming.
+  - Music never goes at the top, and nothing from a private server this Home doesn't show.
 - **Make one**: choose **Showcase** in **New Home**. It starts with Jump Back In, Up Next, Continue Reading and the libraries of your first Jellyfin server.
-- **Change its rows**: tap **Edit**, or press and hold a row, to open its settings. Under **Rows**, tap **Reorder** to drag them, swipe one left to remove it, or tap **Add Row**. Tap a row for its options: its name, how many it shows, what's under each cover, and for Jump Back In, Up Next and Continue Reading, which servers and libraries.
+- **Change its rows**: tap **Edit**, or press and hold a title and choose **Edit Rows**, to open its settings. Under **Rows**, tap **Reorder** to drag them, swipe one left to remove it, or tap **Add Row**. Tap a row for its options: its name, how many it shows, what's under each cover, and for Jump Back In, Up Next and Continue Reading, which servers and libraries.
 - **From a library or folder**: **Add to Home** puts it on a Showcase Home as a row. A server itself can't be a row.
 - **Change its kind**: in the Home's settings, choose **Kind**. Nothing is lost. A Home changed to Showcase keeps the tiles and stacks it doesn't show, and they come back when you change it back.
 - **Saved Servers Under the Rows** and **Backdrop** are in its settings, both off to start. Its name, theme, lock and private servers work as on any Home.

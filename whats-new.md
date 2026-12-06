@@ -12,6 +12,30 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### A big, turning top for Showcase Homes
+
+_Version 1.461.0 · 5 December 2026_
+
+- The title at the top of a Showcase Home now fills the top of the screen with its artwork.
+- It turns through the first title of each row; swipe to turn it yourself.
+- Hold any title and choose Put at the Top to keep it there.
+
+<img src="images/iphone-18-pro-max/showcase-home.png" width="300" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme: a film's artwork fills the top of the screen, with its name, Resume, Details and dots over its foot, above the rows">
+
+<details markdown="1">
+<summary>Everything in 1.461.0</summary>
+
+**New**
+
+- At the Top, in a Showcase Home's settings: Rotating or One Item, with Takes From and Turns Every.
+- A book at the top shows its cover.
+
+**Changed**
+
+- Holding a title on a Showcase Home opens Put at the Top and Edit Rows.
+
+</details>
+
 ### Your servers, even offline
 
 _Version 1.460.0 · 5 December 2026_

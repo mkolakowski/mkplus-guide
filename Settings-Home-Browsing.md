@@ -71,6 +71,7 @@ Tap a Home in the list to open its page.
 - **Lock with Face ID** hides this Home's widgets behind Face ID once the app has been put away. On an iPhone without Face ID it says Touch ID, or your passcode.
 - **Show Private Servers** and **Always Hide Private Servers** decide whether private servers show on this Home. See [Privacy and Face ID](Privacy-and-Face-ID.html).
 - **Widgets** lists this Home's widgets. Tap one, or swipe it right, for its options, and swipe it left to remove it. **Reorder** lets you drag them into order, and **Add Widgets** adds more.
+- **At the Top**, on a Showcase Home: **Rotating** or **One Item** (**Preview** is coming). For Rotating, **Takes From** chooses the rows it turns through and **Turns Every** how often (5, 8 or 15 seconds, or Only by Hand); for One Item, **Title** is the one you put there with **Put at the Top**. See [Your Home](Home-Screen.html#showcase-homes).
 - **Rows**, on a Showcase Home in place of Widgets, lists its rows the same way, with **Add Row**.
 - **Delete** (it carries the Home's name) removes the Home and its widgets. The servers and folders they showed stay as they are. It only shows when you have more than one Home.
 
