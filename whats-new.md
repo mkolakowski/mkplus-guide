@@ -12,6 +12,32 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Showcase Homes on the open iPhone Duo and the iPad
+
+_Version 1.465.0 · 6 December 2026_
+
+- Open your iPhone Duo upright and a Showcase Home's top stays above the fold while its rows scroll below it.
+- On its side the artwork runs across the screen, with the words and buttons left of the fold; folded like a book, the top fills the left page and the rows the right one.
+- On the iPad and a big iPhone on its side, the top runs across the screen with the words on the left.
+- Films, shows and books open over the whole screen on the open Duo and the iPad, split at the fold.
+
+<img src="images/iphone-18-pro-max/showcase-home-side.png" width="300" alt="A Showcase Home on an iPhone 18 Pro Max on its side: Harbor Lights' artwork runs across the screen, its name, Resume and Details on the left half, and the first row below">
+
+<details markdown="1">
+<summary>Everything in 1.465.0</summary>
+
+**New**
+
+- Showcase Homes laid out for the open iPhone Duo upright, on its side and folded like a book, a big iPhone on its side, and the iPad both ways round.
+- With two Homes side by side on the open Duo, a Showcase Home in one half shows its top over its rows, as on the folded Duo.
+
+**Changed**
+
+- A film, show or book opened from a Showcase Home opens over the whole screen on the open Duo and the iPad, rather than in a card.
+- A Showcase Home is never shown in a card on the open Duo or the iPad on its side, whatever Server List's layout says.
+
+</details>
+
 ### Books and series open over their covers from a Showcase Home
 
 _Version 1.464.0 · 6 December 2026_

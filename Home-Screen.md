@@ -168,6 +168,8 @@ The title at the top fills the top of the screen with its artwork. Over it are w
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-home.png" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme: a film's artwork fills the top of the screen, with its name, Resume, Details and dots over its foot, above the rows, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+<div class="shot-variant shot-duo-open-side"><img src="images/duo-open-side/showcase-home.png" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme: a film's artwork fills the top of the screen, with its name, Resume, Details and dots over its foot, above the rows, on the iPhone Duo, open on its side" loading="lazy"><div class="shot-label">iPhone Duo — open, on its side</div></div>
+<div class="shot-variant shot-ipad-air-11"><img src="images/ipad-air-11/showcase-home.png" alt="A Showcase Home on an iPhone 18 Pro Max in the Nebula theme: a film's artwork fills the top of the screen, with its name, Resume, Details and dots over its foot, above the rows, on an iPad Air 11-inch" loading="lazy"><div class="shot-label">iPad Air 11-inch</div></div>
 </div>
 
 - **At the Top** is in the Home's settings:
@@ -184,6 +186,7 @@ The title at the top fills the top of the screen with its artwork. Over it are w
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-media-page.png" alt="A film's page opened from a Showcase Home on an iPhone 18 Pro Max: Salt & Static over its artwork, with its year, rating, running time and genre as capsules, a Play button, and the Watched, Favorite and Downloaded buttons, above More Like This, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+<div class="shot-variant shot-duo-open-side"><img src="images/duo-open-side/showcase-media-page.png" alt="A film's page opened from a Showcase Home on an iPhone 18 Pro Max: Salt & Static over its artwork, with its year, rating, running time and genre as capsules, a Play button, and the Watched, Favorite and Downloaded buttons, above More Like This, on the iPhone Duo, open on its side" loading="lazy"><div class="shot-label">iPhone Duo — open, on its side</div></div>
 </div>
 
 <div class="shot" markdown="0">
@@ -241,6 +244,37 @@ Open on its side, Home starts in **Spotlight**. Left of the fold is the one thin
 - With no Spotlight or Continue Watching on that Home, the spotlight shows the newest thing on its first shelf.
 - While you edit Home, it's two columns, so you can drag a widget anywhere.
 - To go back to another layout, choose it in Settings → Home Screen → **Unfolded, on Its Side**.
+
+## A Showcase Home on bigger screens
+
+A Showcase Home lays itself out for the screen it's on. Server List's Home layouts (**One Column**, **Two Columns**, **Spotlight**, **In a Card**) are for widget Homes; a Showcase Home follows the screen, except **Two Homes Side by Side**.
+
+<img src="images/duo-unfolded/showcase-home.png" width="260" alt="A Showcase Home on the iPhone Duo open upright in the Nebula theme: Harbor Lights fills the half above the fold with its name, Resume, Details and dots, and the rows start below the fold">
+
+- **The iPhone Duo open upright**, or folded like a laptop: the top stays put in the half above the fold, and only the rows scroll, in the half below it. Nothing slides across the fold.
+
+<img src="images/duo-open-side/showcase-home.png" width="520" alt="A Showcase Home on the iPhone Duo open on its side: Harbor Lights' artwork runs across the screen, its name, Resume and Details left of the fold, and the first row below">
+
+- **Open on its side**: the artwork runs across the screen, and the words and buttons stay left of the fold. The rows come below it, and scroll with it.
+- **Folded like a book, on its side**: the top fills the left page, and the rows scroll on the right page.
+- **Two Homes Side by Side**: a Showcase Home in one half shows its top over its rows, as on the folded Duo. Its top turns but doesn't play a preview; go to that Home for one.
+
+<div class="shot" markdown="0">
+<div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/showcase-home-side.png" alt="A Showcase Home on an iPhone 18 Pro Max on its side: Harbor Lights' artwork runs across the screen, its name, Resume and Details on the left half, and the first row below, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
+<div class="shot-variant shot-ipad-air-11"><img src="images/ipad-air-11/showcase-home-side.png" alt="A Showcase Home on an iPhone 18 Pro Max on its side: Harbor Lights' artwork runs across the screen, its name, Resume and Details on the left half, and the first row below, on an iPad Air 11-inch" loading="lazy"><div class="shot-label">iPad Air 11-inch</div></div>
+</div>
+
+- **A big iPhone on its side**, such as the 18 Pro Max: as the unfolded Duo on its side, without the fold. The words and buttons take the left half.
+
+<img src="images/ipad-air-11/showcase-home.png" width="260" alt="A Showcase Home on an iPad Air upright: Harbor Lights at the top, and three rows of bigger covers below it">
+<img src="images/ipad-air-11/showcase-home-side.png" width="520" alt="A Showcase Home on an iPad Air on its side: Harbor Lights' artwork across the screen, its words on the left, and the rows below">
+
+- **The iPad**: upright, the top over the rows, with bigger covers and more rows on the screen. On its side, the artwork runs across and the words keep to the left.
+
+<img src="images/duo-open-side/showcase-media-page.png" width="520" alt="Salt & Static's page opened from a Showcase Home on the iPhone Duo open on its side: its name, facts, Play and buttons left of the fold over its artwork, and More Like This on the right">
+<img src="images/ipad-air-11/showcase-media-page-side.png" width="520" alt="Salt & Static's page opened from a Showcase Home on an iPad Air on its side: its name, facts, Play and buttons at the foot on the left, and More Like This on the right">
+
+- **Pages opened from it** open over the whole screen on the unfolded Duo and the iPad, not in a card. On its side, the name, facts and buttons sit on the left (left of the fold on the Duo) and the story and **More Like This** on the right. Open upright, the name and buttons are above the fold and the rest below it; a book shows its cover above the fold and its name and buttons below.
 
 ## Related pages
 
