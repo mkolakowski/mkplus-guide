@@ -71,7 +71,7 @@ On the iPhone Duo open on its side, the page runs across the whole screen: the p
 
 When you tap a movie or episode you've started, Settings → **Jellyfin** → **Partly Watched Videos** decides what happens. **Ask** offers **Resume from** the time you got to or **Start Over**, and **Resume** and **Start Over** do that every time. A movie's own page has **Resume** and **Restart** buttons either way.
 
-Opened from a Showcase Home, a movie or show can open floating over its artwork instead: see [Your Home](Home-Screen.html#showcase-homes).
+Opened from a Showcase Home, a movie or show can open floating over its artwork instead: see [Your Home](Home-Screen.html#showcase-homes). On the open iPhone Duo and the iPad it opens over the whole screen, not in a card, and splits at the fold: see [A Showcase Home on bigger screens](Home-Screen.html#a-showcase-home-on-bigger-screens).
 
 A silent preview on a Showcase Home doesn't count as watching, so it never moves your place.
 

@@ -124,7 +124,7 @@ If you'd rather not have series pages, turn off Settings → **Catalogs** → **
 
 ### A book's page
 
-Tapping a book opens its page, the way a movie opens its own: the cover, title and author, the series it's in and where, its pages and size, when it was published, how far you've read and its summary. **Read** opens the book (**Continue** once you've started, **Read Again** once you've finished), and closing the book brings you back to its page. The **Mark as Read** button beside it, a book with a tick, marks the book read or unread. From a Showcase Home set to open pages floating, a book or series opens on a dark page over its cover instead: see [Showcase Homes](Home-Screen.html#showcase-homes).
+Tapping a book opens its page, the way a movie opens its own: the cover, title and author, the series it's in and where, its pages and size, when it was published, how far you've read and its summary. **Read** opens the book (**Continue** once you've started, **Read Again** once you've finished), and closing the book brings you back to its page. The **Mark as Read** button beside it, a book with a tick, marks the book read or unread. From a Showcase Home set to open pages floating, a book or series opens on a dark page over its cover instead: see [Showcase Homes](Home-Screen.html#showcase-homes). On the open iPhone Duo and the iPad that page covers the whole screen, with the cover and buttons on the left on its side, and above the fold upright.
 
 The publication date comes from the server, or from the file itself for a comic (CBZ) or EPUB on a share. It's as exact as they know: a day, a month or just a year. When neither has one, the page leaves it out.
 

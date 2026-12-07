@@ -92,6 +92,7 @@ The Duo folds, and the app notices how it's held: closed, open, and partly folde
 ### Unfolded
 
 - Home can be **One Column**, **Two Columns**, **Two Homes Side by Side** or **Spotlight**: the one thing to carry on with, big, left of the fold, and your shelves right of it. Upright, it's **Two Columns** to start with; on its side, **Spotlight**. On its side it can also be **In a Card**, a card down the middle. See [Home on the open iPhone Duo](Home-Screen.html#home-on-the-open-iphone-duo). Pick them in Settings → Home Screen → **Unfolded, Upright** and **Unfolded, on Its Side**. **Header in the Top Area** and **Content Under the Bottom Bar** change how upright Home meets the screen's edges.
+- A Showcase Home ignores those layouts and follows the pose instead: never in a card, the top above the fold upright, the artwork across the screen on its side. Pages opened from it open over the whole screen, not in a card. See [A Showcase Home on bigger screens](Home-Screen.html#a-showcase-home-on-bigger-screens).
 - **Home Buttons in the Tab Bar** (Home Screen) moves **+** and **Edit** into the tab bar, so they're within reach.
 - Settings keeps its list of pages on the left and the page you pick on the right, with the Duo on its side. Switch it with **Two Columns on Its Side**. See [Settings](Settings.html#settings-display).
 - A book shows two pages side by side on its side. Upright it shows one, unless **Two Pages When Upright** is on in Settings → Reading → **Page Layout**.
@@ -124,6 +125,7 @@ Upright, and bent so the fold runs across, the Duo can stand on a table. **Table
 ## iPad
 
 - Home has its own **iPad** section in Settings → Home Screen. **Upright** and **On Its Side** can each be **One Column**, **Two Columns**, **Two Homes Side by Side**, **Spotlight** (split down the middle) or, on its side, **In a Card**. **Search Bar** puts **Search All Servers** across the top. In a narrow Split View or Slide Over window, Home is one column.
+- A Showcase Home follows the screen instead of these layouts, with bigger covers and more rows, and its pages open over the whole screen. See [A Showcase Home on bigger screens](Home-Screen.html#a-showcase-home-on-bigger-screens).
 - **Home Buttons in the Tab Bar** moves **+** and **Edit** into the tab bar.
 - A book shows two pages side by side upright as well as on its side, because **Two Pages When Upright** is on to start with on an iPad.
 - On a book server's series page, with the iPad on its side, **Series Details Beside the List** (Settings → Catalogs) puts the series' details in a column beside its books, as on the Duo. Upright, they stay above the list.
