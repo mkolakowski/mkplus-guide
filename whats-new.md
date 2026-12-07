@@ -12,6 +12,27 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Showcase Homes on Apple TV
+
+_Version 1.466.0 · 7 December 2026_
+
+- On Apple TV, New Home asks Widgets or Showcase.
+- A Showcase Home fills the screen with one title's artwork, with your first row along the bottom.
+- It turns through your rows' first titles, or keeps one you put at the top; move left or right on the remote to turn it.
+
+<img src="images/apple-tv/showcase-home.png" width="300" alt="A Showcase Home on Apple TV: Night Ferry's next episode, The Lower Deck, fills the screen under Up Next, with Play and the dots over the artwork's foot, and the Jump Back In row along the bottom">
+
+<details markdown="1">
+<summary>Everything in 1.466.0</summary>
+
+**New**
+
+- Showcase Homes on Apple TV: one title as big as the screen, Rotating or One Item, with Jump Back In, Up Next and your libraries as rows.
+- Edit Home on Apple TV has At the Top above the rows, and each row can say whether the top takes from it.
+- Hold a title in a Showcase Home's row on Apple TV and choose Put at the Top.
+
+</details>
+
 ### Showcase Homes on the open iPhone Duo and the iPad
 
 _Version 1.465.0 · 6 December 2026_
