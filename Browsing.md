@@ -146,7 +146,7 @@ The **Downloads** tab lists what's saved, in groups: **Downloading**, **Ready to
 
 ### Keep a show or series in sync
 
-**Sync** keeps a Jellyfin show, one of its seasons, or a manga or book series on your iPhone and follows the server as it changes. On a show's page it's the tile beside **Favorite** and **Home**. For a season, it's the round button at the end of the season chips. On a series page it sits under the read button, between **Mark Read** and **Home**.
+**Sync** keeps a Jellyfin show, one of its seasons, or a manga or book series on your iPhone and follows the server as it changes. On a show's page it's the tile beside **Favorite** and **Home**. For a season, it's the round button at the end of the season chips. On a series page it sits under the read button, next to **Read**.
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/keep-in-sync.png" alt="Keep in Sync on an iPhone 18 Pro Max, a panel over a series page with Off, Everything, Unread, The Next 3 ticked and New Ones Only, and a card saying one chapter is on the iPhone and it waits for Wi-Fi, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
