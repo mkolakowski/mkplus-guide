@@ -12,6 +12,29 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Want to Read for Kavita
+
+_Version 1.467.0 · 18 December 2026_
+
+- Kavita catalogs have a Want to Read entry right after On Deck, with the series you've saved for later.
+- A bookmark on a Kavita series page adds it to Want to Read: tap To Read, and it reads On List once it's there.
+
+<img src="images/iphone-18-pro-max/books-want-to-read.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max with its bookmark filled in and named On List, beside the Read, Sync and Home buttons">
+
+<details markdown="1">
+<summary>Everything in 1.467.0</summary>
+
+**New**
+
+- Want to Read in Kavita catalogs, right after On Deck: the series on your Kavita Want to Read list.
+- To Read on a Kavita series page adds the series to your Want to Read list; it reads On List once it's there, and another tap takes it off.
+
+**Changed**
+
+- On a series page, Mark Read is now just Read (Unread once you've read it all), so every button's name fits.
+
+</details>
+
 ### Showcase Homes on Apple TV
 
 _Version 1.466.0 · 7 December 2026_
@@ -592,7 +615,7 @@ _Version 1.443.0 · 30 November 2026_
 - On the open iPhone Duo on its side, a series' details fill the left screen and its books the right.
 - A swipe along a folder's Carousel always stops with a cover in the middle.
 
-<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max, its page in a deep red taken from its red cover: the cover, name and details, a Continue Chapter 2 button across the page with Mark Read, Sync and Home under it, the summary, and All Chapters">
+<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max, its page in a deep red taken from its red cover: the cover, name and details, a Continue Chapter 2 button across the page with Read, Sync and Home under it, the summary, and All Chapters">
 
 <details markdown="1">
 <summary>Everything in 1.443.0</summary>
@@ -787,7 +810,7 @@ _Version 1.432.0 · 27 November 2026_
 - Mark Read, New Ones and Home sit under the read button, each with its name.
 - On the iPhone Duo and iPad, the strip beside a series' card keeps your Home's colors. Turn on Series Color Around the Card to fill it with the series' instead.
 
-<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max: its cover, name and two lines of details, a Continue Chapter 2 button across the page with Mark Read, Sync and Home under it, the summary, and All Chapters listing each chapter with its read mark and a round Read button">
+<img src="images/iphone-18-pro-max/books-series.png" width="300" alt="The Tide Pages series on an iPhone 18 Pro Max: its cover, name and two lines of details, a Continue Chapter 2 button across the page with Read, Sync and Home under it, the summary, and All Chapters listing each chapter with its read mark and a round Read button">
 
 <details markdown="1">
 <summary>Everything in 1.432.0</summary>
