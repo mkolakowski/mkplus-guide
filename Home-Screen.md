@@ -274,7 +274,7 @@ A Showcase Home lays itself out for the screen it's on. Server List's Home layou
 <img src="images/duo-open-side/showcase-media-page.png" width="520" alt="Salt & Static's page opened from a Showcase Home on the iPhone Duo open on its side: its name, facts, Play and buttons left of the fold over its artwork, and More Like This on the right">
 <img src="images/ipad-air-11/showcase-media-page-side.png" width="520" alt="Salt & Static's page opened from a Showcase Home on an iPad Air on its side: its name, facts, Play and buttons at the foot on the left, and More Like This on the right">
 
-- **Pages opened from it** open over the whole screen on the unfolded Duo and the iPad, not in a card. On its side, the name, facts and buttons sit on the left (left of the fold on the Duo) and the story and **More Like This** on the right. Open upright, the name and buttons are above the fold and the rest below it; a book shows its cover above the fold and its name and buttons below.
+- **Pages opened from it** open over the whole screen on the unfolded Duo and the iPad, not in a card. On its side, the name, facts and buttons sit on the left (left of the fold on the Duo) and the story and **More Like This** on the right. Open upright, the name and buttons are above the fold and the rest below it; a book shows its cover above the fold and its name and buttons below. On its side, a book with no summary has its cover, larger, on the right.
 
 ## Related pages
 

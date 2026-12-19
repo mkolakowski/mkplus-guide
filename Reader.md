@@ -36,7 +36,7 @@ Tap the middle of a page to show or hide the controls. Everything else is a gest
 
 A manga or other right-to-left comic reads from the right: taps, swipes and the curl all follow its direction.
 
-Past the last page the reader offers the next book in the folder, or the next chapter on a book server, with **Read Next**. Going back past the first page offers **Read Previous**. Settings → Reading → **Controls & Closing** → **At the End** can close the book instead (**Close the Book**) or do nothing (**Nothing**).
+Past the last page the reader offers the next book in the folder, or the next chapter on a book server, with **Read Next**, from Home too. A book from Home finds its series on a Kavita server or a share; from another catalog it offers only **Close**. Going back past the first page offers **Read Previous**. Settings → Reading → **Controls & Closing** → **At the End** can close the book instead (**Close the Book**) or do nothing (**Nothing**).
 
 ## The controls
 
