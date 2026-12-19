@@ -67,7 +67,7 @@ Tap a movie to open its page: its picture with the title and the year, rating an
 - **More Like This**, under the summary, shows what your server finds is like it. Tap one for its page. Settings → File Browsing → **More Like This** turns the row off.
 - **Cast & Crew** runs along the bottom.
 
-On the iPhone Duo open on its side, the page runs across the whole screen: the picture fills both halves, the title sits on the left, and the buttons and the rest are on the right, lower down where your thumb is. Nothing sits across the fold. Settings → File Browsing → **Movie Pages Across the Fold** turns it off, and the page is a card down the middle.
+On the iPhone Duo open on its side, the page runs across the whole screen: the picture fills both halves, the title sits on the left, and the buttons and the rest are on the right, lower down where your thumb is. Nothing sits across the fold. Settings → File Browsing → **Movie Pages Across the Fold** turns it off, and the page is a card down the middle. Folding, unfolding or turning the Duo keeps the page open, and a film that's playing keeps playing from the same spot, with the audio and subtitles you picked.
 
 When you tap a movie or episode you've started, Settings → **Jellyfin** → **Partly Watched Videos** decides what happens. **Ask** offers **Resume from** the time you got to or **Start Over**, and **Resume** and **Start Over** do that every time. A movie's own page has **Resume** and **Restart** buttons either way.
 

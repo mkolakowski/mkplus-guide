@@ -35,7 +35,7 @@ Tap the video to show or hide the controls. While it plays they go away on their
 - **Playback Options** (the captions button) holds the audio, subtitles, speed and more. See below.
 - **Playback Speed**, **Sleep Timer**, **Picture in Picture**, **Rotate Video** and the **Settings** gear are buttons too. Which of them show, and where, is up to you: see [Lay the controls out your way](#lay-the-controls-out-your-way).
 
-Turn your iPhone on its side and the video fills the screen. The controls rearrange themselves to suit, and on a side the media buttons can stack down one edge.
+Turn your iPhone on its side and the video fills the screen. The controls rearrange themselves to suit, and on a side the media buttons can stack down one edge. On the iPhone Duo, folding, unfolding or turning the phone doesn't stop a video: it keeps playing at the same spot, with the audio and subtitles you picked.
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/watch-player-side.png" alt="A video playing on its side with the controls showing, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
@@ -54,7 +54,7 @@ Turn your iPhone on its side and the video fills the screen. The controls rearra
 
 ## Audio, subtitles and speed
 
-Tap **Playback Options**. By default it opens a short menu with **Subtitles**, **Audio**, **Speed**, **Rotate** and **All Playback Options…**. Press and hold the button for the full menu.
+Tap **Playback Options**. By default it opens a short menu with **Subtitles**, **Audio**, **Speed**, **Rotate** and **All Playback Options…**. Press and hold the button for the full menu. In Apple's player, VoiceOver reads the subtitle or audio you pick from the system menu as soon as you pick it.
 
 <div class="shot" markdown="0">
 <div class="shot-variant shot-iphone-18-pro-max"><img src="images/iphone-18-pro-max/watch-playback-options.png" alt="The Playback Options sheet with audio, subtitles, rotate and speed, on an iPhone 18 Pro Max" loading="lazy"><div class="shot-label">iPhone 18 Pro Max</div></div>
@@ -135,7 +135,7 @@ The Media Controls page is also the way to add buttons that aren't there to star
 A copy button copies the video you're watching to a folder you picked when you made the button, on the same SMB server or another one. Make as many as you like, such as one for an archive and one for the kids' shows.
 
 1. Go to Settings → **Copy Buttons** and tap **New Copy Button**. You can also tap a slot in Media Controls and choose **New Copy Button…** there.
-2. Give it a name and pick an **Icon** for it, so two copy buttons are easy to tell apart in the player. Then tap **Copies To** and pick a server and a folder.
+2. Give it a name and pick an **Icon** for it, so you can tell two copy buttons apart in the player. Then tap **Copies To** and pick a server and a folder.
 3. Under **If It's Already There**, choose what happens when that folder already has a file with the same name:
    - **Ask** asks each time. **Copy Anyway** saves a second copy with a number added to its name.
    - **Keep Both** saves a second copy without asking.

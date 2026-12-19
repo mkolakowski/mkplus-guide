@@ -35,6 +35,8 @@ You can open a server from Home, or from the **Servers** tab if you've turned it
 
 Folders open one inside the other, with a back button at the top left. Pull down in a folder to refresh it. Tap a video to play it in the [video player](Video-Player.html). Tapping a comic, book or PDF opens its page, with a **Read** button that opens it in the [reader](Reader.html) (see [A book's page](OPDS-Catalogs.html#a-books-page)); the **Read** button on its cover opens it straight away. Pictures open in the image viewer.
 
+On the iPhone Duo, folding, unfolding or turning the phone keeps your place: the page you had open in the **Servers** tab, and a book you opened from a series, stay as they were.
+
 ## A folder
 
 <div class="shot" markdown="0">
