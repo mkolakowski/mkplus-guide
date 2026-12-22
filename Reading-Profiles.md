@@ -61,7 +61,7 @@ A profile answers every setting, so a profile on a book hides the book server's 
 
 ## Changing a book while you read
 
-In **Reading Options** or **Aa**, a change is for this book only. The line under each setting says where it comes from: **This book**, a profile's name, **Library**, **Catalog** or **Settings**.
+In **Reading Options** or **Aa**, a change is for this book only. The line under each setting says where it comes from: **This book**, a profile's name, **Catalog** or **Settings**.
 
 - **Profile** picks a profile for this book.
 - **Update** with the profile's name, such as **Update Manga**, moves this book's changes into the profile it reads with, so every book with that profile gets them. When no profile applies, it's **Update Defaults**, which moves them into Settings → Reading.

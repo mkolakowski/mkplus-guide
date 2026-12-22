@@ -72,6 +72,8 @@ Turning on Reduce Transparency in your iPhone's Accessibility settings makes the
 
 **Changelog** lists what changed in every version, newest first. Each version has its date, a title, and its changes under **New**, **Changed** and **Fixed**. Type in **Search Changelog** to look for a word, such as a feature's name. The list starts at the version that added the changelog, and says so at the bottom.
 
+Under **With Each Change**, four switches decide what each change can carry, here and in What's New: **Show Me Buttons** open the setting a change is about, **Switches Beside Changes** turn a new setting on or off right there, **Guide Links** open the guide's page about it in Safari, and **Pictures from the Guide** shows a picture of the change, loaded from the guide site when it's on screen. All four are on to start with.
+
 ## What's New After Updates
 
 The first time you open MK Plus after it updates, a **What's New** popup shows the highlights. Tap **See Full Changelog** to open the whole list, or **Continue** to close the popup. A version with only behind-the-scenes fixes doesn't bring the popup up.
