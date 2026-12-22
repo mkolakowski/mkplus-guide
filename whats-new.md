@@ -12,6 +12,29 @@ The highlights of each MK Plus update since public TestFlight testing began (ver
 
 ## December 2026
 
+### Previews and More Like This on Apple TV
+
+_Version 1.468.0 · 22 December 2026_
+
+- On Apple TV, a Showcase Home can preview the title at the top: rest the remote on it and it plays there with no sound.
+- A film or show opened from a Showcase Home on Apple TV has More Like This along the bottom of its page.
+
+<img src="images/apple-tv/showcase-more-like-this.png" width="300" alt="A film's page on Apple TV opened from a Showcase Home: its name, facts and buttons over the backdrop, and More Like This, a row of posters of similar films, along the bottom">
+
+<details markdown="1">
+<summary>Everything in 1.468.0</summary>
+
+**New**
+
+- Preview for a Showcase Home on Apple TV, in Edit Home's At the Top: with the remote resting on the top, a film or episode you've started, or one that's next, plays in place of its artwork with no sound for up to 30 seconds. It stops when the remote moves off the top, and where you left off doesn't move.
+- More Like This on Apple TV: a film or show opened from a Showcase Home lists what your server finds is like it, along the bottom of its page.
+
+**Changed**
+
+- Light Sync leaves a preview alone: the lights follow only what you're watching.
+
+</details>
+
 ### Want to Read for Kavita
 
 _Version 1.467.0 · 18 December 2026_
